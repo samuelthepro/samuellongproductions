@@ -218,7 +218,7 @@
      without JavaScript every category shows */
   main section{display:none;}
   html.no-js main section{display:block;}
-  html:not([data-cat]) main section#weddings{display:block;}
+  html:not([data-cat]) main section#greek{display:block;}
   html[data-cat="weddings"] #weddings,html[data-cat="seniors"] #seniors,html[data-cat="greek"] #greek,html[data-cat="commercial"] #commercial{display:block;}
   /* Hero: title plus one line, short enough that the bar and the first piece share the first screen */
   .hero{min-height:min(56svh,620px);padding:clamp(120px,16vh,160px) var(--gutter) clamp(36px,6vh,60px);}
@@ -231,7 +231,7 @@
   .wf-tabs::-webkit-scrollbar{display:none;}
   .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
   .wf-tab:hover{color:var(--text);}
-  html:not([data-cat]) #wf-weddings,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
+  html:not([data-cat]) #wf-greek,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
   .wf-side{flex:0 0 auto;display:flex;align-items:center;gap:12px;}
   .wf-mode{display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.04);}
   .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 16px;transition:color .2s,background-color .2s;}
@@ -284,7 +284,7 @@
     <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.45;mix-blend-mode:screen;"></div>
     <div class="hero-copy">
       <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(54px,11vw,150px);">Photo pricing</h1>
-      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:600px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Engagement sessions, senior portraits, Ole Miss Greek Life and events with SLP Media, and commercial photography. Starting prices; I tailor the final scope to your project.</p>
+      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:600px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Ole Miss Greek Life and events with SLP Media, engagement sessions, commercial photography and senior portraits. Starting prices; I tailor the final scope to your project.</p>
     </div>
   </header>
 
@@ -293,119 +293,23 @@
   <nav id="wayfinder" aria-label="Pricing categories and booking">
     <div class="wf-in">
       <div id="wf-tabs" class="wf-tabs" role="group" aria-label="Category">
-        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('weddings')">Engagement</button>
-        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
-        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('weddings')">Engagement</button>
         <button id="wf-commercial" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('commercial')">Commercial</button>
+        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
       </div>
       <div class="wf-side">
         <div class="wf-mode" role="group" aria-label="Video or photo">
           <a id="wf-other" href="pricing-video.html#weddings">Video</a>
           <a href="pricing-photo.html" aria-current="page">Photo</a>
         </div>
-        <a id="wf-book" class="wf-book" href="contact.html?type=weddings&amp;from=pricing-weddings-photo">Book Engagement</a>
+        <a id="wf-book" class="wf-book" href="contact.html?type=greek&amp;from=pricing-greek-photo">Book Greek Life</a>
       </div>
     </div>
   </nav>
 
   <!-- CATEGORIES: one open at a time, see html[data-cat] -->
   <main id="main">
-
-    <!-- 01 ENGAGEMENT (PHOTO). The id stays #weddings so links from the video page and portfolio keep landing here. -->
-    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
-      <div style="max-width:1200px;margin:0 auto;">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
-          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
-            <img loading="lazy" src="uploads/portfolio/jeb-ashlyn-sunset-reach.jpg" alt="Engaged couple holding hands against the sunset at Sardis Lake, engagement photography in north Mississippi" style="width:100%;height:100%;object-fit:cover;display:block;">
-          </div>
-          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
-            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
-              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Engagement</h2>
-            </div>
-            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Your engagement is a chapter worth remembering, in Oxford, Jackson, or anywhere in Mississippi. These packages are a starting point. I'll build a custom session around your story.</p>
-            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $350</div>
-          </div>
-        </div>
-
-        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
-            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Engagement Photography</span>
-            <span style="flex:1;height:1px;background:var(--line);"></span>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essential</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A timeless option to announce your engagement. 30-minute session at one location, up to 15 fully edited high-res images via private online gallery.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Signature</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$475</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Our most popular option. 1-hour session at up to two locations, up to 30 fully edited images, a social-ready gallery, and personal printing rights.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Premium</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$600</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">The complete experience. Two-hour session at multiple locations, two outfit changes, 50+ edited images, plus a 1–2 minute cinematic story video.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 SENIORS (PHOTO) -->
-    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
-      <div style="max-width:1200px;margin:0 auto;">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
-          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
-            <img loading="lazy" src="uploads/portfolio/saige-morgan-grad-toast-wide.jpg" alt="Senior portrait photography: two Ole Miss graduates toasting with champagne flutes on the field at Vaught-Hemingway Stadium" style="width:100%;height:100%;object-fit:cover;display:block;">
-          </div>
-          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
-            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
-              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Seniors</h2>
-            </div>
-            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Bold, editorial senior and family portraits that actually feel like you, at Ole Miss, around Oxford, or in the Jackson metro. Custom coverage and locations to preserve your story for years to come. <a href="seniors.html#portraits" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">See senior sessions</a>.</p>
-            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $275</div>
-          </div>
-        </div>
-
-        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
-            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Photography Sessions</span>
-            <span style="flex:1;height:1px;background:var(--line);"></span>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essential Session</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$275</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A relaxed option for a handful of professional photos. 30-minute session at one location, up to 15 fully edited high-res images via private online gallery.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Signature Session</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Our most popular option. 1-hour session at up to two locations, up to 30 edited images in print-ready and social formats, plus one outfit change. Cap and gown provided.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Premium Session</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$475</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A fully inclusive experience. 2-hour session at multiple locations, two outfit changes, 40+ edited images, also perfect for groups. Cap and gown provided. Delivered via private gallery.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- 03 GREEK LIFE (PHOTO) -->
     <section id="greek" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
@@ -463,6 +367,54 @@
       </div>
     </section>
 
+    <!-- 01 ENGAGEMENT (PHOTO). The id stays #weddings so links from the video page and portfolio keep landing here. -->
+    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
+      <div style="max-width:1200px;margin:0 auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
+          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
+            <img loading="lazy" src="uploads/portfolio/jeb-ashlyn-sunset-reach.jpg" alt="Engaged couple holding hands against the sunset at Sardis Lake, engagement photography in north Mississippi" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
+              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Engagement</h2>
+            </div>
+            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Your engagement is a chapter worth remembering, in Oxford, Jackson, or anywhere in Mississippi. These packages are a starting point. I'll build a custom session around your story.</p>
+            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $350</div>
+          </div>
+        </div>
+
+        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
+            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Engagement Photography</span>
+            <span style="flex:1;height:1px;background:var(--line);"></span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essential</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A timeless option to announce your engagement. 30-minute session at one location, up to 15 fully edited high-res images via private online gallery.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Signature</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$475</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Our most popular option. 1-hour session at up to two locations, up to 30 fully edited images, a social-ready gallery, and personal printing rights.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Premium</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$600</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">The complete experience. Two-hour session at multiple locations, two outfit changes, 50+ edited images, plus a 1–2 minute cinematic story video.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 04 COMMERCIAL (PHOTO) -->
     <section id="commercial" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
       <div style="max-width:1200px;margin:0 auto;">
@@ -511,6 +463,54 @@
       </div>
     </section>
 
+    <!-- 02 SENIORS (PHOTO) -->
+    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
+      <div style="max-width:1200px;margin:0 auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
+          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
+            <img loading="lazy" src="uploads/portfolio/saige-morgan-grad-toast-wide.jpg" alt="Senior portrait photography: two Ole Miss graduates toasting with champagne flutes on the field at Vaught-Hemingway Stadium" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
+              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Seniors</h2>
+            </div>
+            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Bold, editorial senior and family portraits that actually feel like you, at Ole Miss, around Oxford, or in the Jackson metro. Custom coverage and locations to preserve your story for years to come. <a href="seniors.html#portraits" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">See senior sessions</a>.</p>
+            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $275</div>
+          </div>
+        </div>
+
+        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
+            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Photography Sessions</span>
+            <span style="flex:1;height:1px;background:var(--line);"></span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essential Session</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$275</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A relaxed option for a handful of professional photos. 30-minute session at one location, up to 15 fully edited high-res images via private online gallery.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Signature Session</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Our most popular option. 1-hour session at up to two locations, up to 30 edited images in print-ready and social formats, plus one outfit change. Cap and gown provided.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Premium Session</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$475</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A fully inclusive experience. 2-hour session at multiple locations, two outfit changes, 40+ edited images, also perfect for groups. Cap and gown provided. Delivered via private gallery.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- CUSTOM QUOTE -->
@@ -544,15 +544,15 @@
       </div>
     </div>
     <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
       <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
+      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
       <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
+      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
       <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
     </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering wedding films, senior portraits, Ole Miss Greek life, events and commercial work. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
+    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
     <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
     <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
       <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>

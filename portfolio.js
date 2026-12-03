@@ -8,7 +8,7 @@
   var html = document.documentElement;
   var MODE = html.getAttribute('data-mode') || 'choose';
   var PAGE = html.getAttribute('data-page') === 'pricing' ? 'pricing' : 'portfolio';
-  var CATS = ['weddings', 'seniors', 'greek', 'commercial'];
+  var CATS = ['greek', 'weddings', 'commercial', 'seniors']; // Samuel's priority order; the first one opens by default
   var LABELS = { weddings: 'Weddings', seniors: 'Seniors', greek: 'Greek Life', commercial: 'Commercial' };
   if (MODE === 'photo') LABELS.weddings = PAGE === 'pricing' ? 'Engagement' : 'Wedding/Engagement'; // photo packages are engagement sessions; the photo portfolio's first category is wedding/engagement photos
   if (MODE === 'choose') LABELS.weddings = 'Weddings & engagements'; // photo opens engagements, video opens wedding films
@@ -91,7 +91,7 @@
 
   // ---------- the video and photo pages ----------
   var OTHER = MODE === 'video' ? 'photo' : 'video';
-  window._slpCat = catFromHash() || preCat() || 'weddings';
+  window._slpCat = catFromHash() || preCat() || CATS[0];
 
   function navHeight() { var n = document.querySelector('nav'); return n ? n.offsetHeight : 104; }
   // The fixed nav's height sets where the bar sticks; the bar's height sets where sections scroll to
@@ -150,7 +150,7 @@
   }
   function show(cat, opts) {
     opts = opts || {};
-    if (CATS.indexOf(cat) === -1) cat = 'weddings';
+    if (CATS.indexOf(cat) === -1) cat = CATS[0];
     pauseVideos();
     window._slpCat = cat;
     sync(!!opts.instant);
@@ -168,15 +168,15 @@
   // Bar handlers, plus the old names so nothing outside breaks
   window.slpPick = function (cat) { show(cat, { push: true }); };
   window.slpSetTab = function (t) { t = (t === 'photo') ? 'photo' : 'video'; if (t !== MODE) location.href = PAGE + '-' + t + '.html#' + window._slpCat; };
-  window.slpCat = function (id, noScroll) { if (MODE === 'photo') show(id, { push: true, noScroll: !!noScroll }); else location.href = PAGE + '-photo.html#' + (CATS.indexOf(id) !== -1 ? id : 'weddings'); };
-  window.slpVCat = function (id, noScroll) { if (MODE === 'video') show(id, { push: true, noScroll: !!noScroll }); else location.href = PAGE + '-video.html#' + (CATS.indexOf(id) !== -1 ? id : 'weddings'); };
+  window.slpCat = function (id, noScroll) { if (MODE === 'photo') show(id, { push: true, noScroll: !!noScroll }); else location.href = PAGE + '-photo.html#' + (CATS.indexOf(id) !== -1 ? id : CATS[0]); };
+  window.slpVCat = function (id, noScroll) { if (MODE === 'video') show(id, { push: true, noScroll: !!noScroll }); else location.href = PAGE + '-video.html#' + (CATS.indexOf(id) !== -1 ? id : CATS[0]); };
   // Hash router: #greek opens Greek Life (the old #video-greek and #greek-video forms are accepted too), and with no
   // category in the hash, ?cat=greek does. Returns true for a hash deep link.
   function route() {
     var c = catFromHash();
     if (c) { show(c, { instant: true }); return true; }
     // ?cat=greek (the links on the Google Business Profile and its posts) opens that category in place
-    show(preCat() || 'weddings', { noScroll: true });
+    show(preCat() || CATS[0], { noScroll: true });
     return false;
   }
 

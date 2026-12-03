@@ -206,7 +206,7 @@
      without JavaScript every category shows */
   main section{display:none;}
   html.no-js main section{display:block;}
-  html:not([data-cat]) main section#weddings{display:block;}
+  html:not([data-cat]) main section#greek{display:block;}
   html[data-cat="weddings"] #weddings,html[data-cat="seniors"] #seniors,html[data-cat="greek"] #greek,html[data-cat="commercial"] #commercial{display:block;}
   /* Hero: title plus one line, short enough that the bar and the first piece share the first screen */
   .hero{min-height:min(56svh,620px);padding:clamp(120px,16vh,160px) var(--gutter) clamp(36px,6vh,60px);}
@@ -219,7 +219,7 @@
   .wf-tabs::-webkit-scrollbar{display:none;}
   .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
   .wf-tab:hover{color:var(--text);}
-  html:not([data-cat]) #wf-weddings,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
+  html:not([data-cat]) #wf-greek,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
   .wf-side{flex:0 0 auto;display:flex;align-items:center;gap:12px;}
   .wf-mode{display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.04);}
   .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 16px;transition:color .2s,background-color .2s;}
@@ -230,7 +230,7 @@
   .wf-mode a[aria-current="page"]{color:#08080a;background:#f5f3ef;}
   .wf-book{text-decoration:none;color:#fff;background:var(--accent);padding:11px 20px;border-radius:999px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 18px var(--glow);}
   /* "Book Wedding/Engagement" does not fit beside the Video/Photo switch on phones; the tab above names the category */
-  @media (max-width:480px){html:not([data-cat]) .wf-book-cat,html[data-cat="weddings"] .wf-book-cat{display:none;}}
+  @media (max-width:480px){html[data-cat="weddings"] .wf-book-cat{display:none;}}
   /* Section headers: title, one sentence, one red Book button and one quiet pricing link */
   .sec-head{max-width:68ch;margin-bottom:clamp(28px,5vh,48px);}
   .sec-head h2{margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(40px,7vw,88px);}
@@ -298,7 +298,7 @@
     <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.45;mix-blend-mode:screen;"></div>
     <div class="hero-copy">
       <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(54px,11vw,150px);">Photo portfolio</h1>
-      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:560px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Engagement, senior, Ole Miss Greek Life and commercial photography across Mississippi.</p>
+      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:560px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Ole Miss Greek Life, engagement, commercial and senior photography across Mississippi.</p>
     </div>
   </header>
 
@@ -307,17 +307,17 @@
   <nav id="wayfinder" aria-label="Portfolio categories and booking">
     <div class="wf-in">
       <div id="wf-tabs" class="wf-tabs" role="group" aria-label="Category">
-        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('weddings')">Wedding/Engagement</button>
-        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
-        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('weddings')">Wedding/Engagement</button>
         <button id="wf-commercial" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('commercial')">Commercial</button>
+        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
       </div>
       <div class="wf-side">
         <div class="wf-mode" role="group" aria-label="Video or photo">
           <a id="wf-other" href="portfolio-video.html#weddings">Video</a>
           <a href="portfolio-photo.html" aria-current="page">Photo</a>
         </div>
-        <a id="wf-book" class="wf-book" aria-label="Book Wedding/Engagement" href="contact.html?type=weddings&amp;from=portfolio-weddings-photo">Book<span class="wf-book-cat"> Wedding/Engagement</span></a>
+        <a id="wf-book" class="wf-book" aria-label="Book Greek Life" href="contact.html?type=greek&amp;from=portfolio-greek-photo">Book<span class="wf-book-cat"> Greek Life</span></a>
       </div>
     </div>
   </nav>
@@ -325,84 +325,6 @@
   <!-- CATEGORIES: one open at a time, see html[data-cat] -->
   <main id="main">
 
-
-    <!-- WEDDING/ENGAGEMENT. The id stays #weddings so the head script, portfolio.js and links from other pages keep landing here. -->
-    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
-      <div style="max-width:1280px;margin:0 auto;">
-        <div data-fade class="sec-head">
-          <h2>Wedding/Engagement photos</h2>
-          <p>Engagement sessions and surprise proposals in Oxford, Jackson and across Mississippi.</p>
-          <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=weddings&amp;from=portfolio-weddings-photo">Book Wedding/Engagement</a>
-            <a class="link-quiet" href="pricing-photo.html#weddings">Engagement photo pricing</a>
-          </div>
-        </div>
-        <div data-fade style="columns:clamp(180px,23vw,280px);column-gap:14px;">
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Cochrane_Wedding_426-f14e7ab0-1500.jpg" alt="Bride and groom portrait at a Mississippi wedding" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-proposal-kneel.jpg" alt="Surprise proposal at Sardis Lake, he kneels under a tree by the water at sunset, proposal photography in Mississippi" width="1600" height="1066" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/ES6A9365-c1b78538-1500.jpg" alt="Couple walking hand in hand during an engagement session in Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-kiss.jpg" alt="Newly engaged couple kissing in a golden field at sunset, engagement photography in north Mississippi" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-gazebo-proposal.jpg" alt="Surprise proposal at a lakeside gazebo" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-fountain-proposal.jpg" alt="Proposal by the fountain" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-sunset-reach.jpg" alt="Engaged couple holding hands at arm's length against the sunset at Sardis Lake" width="1600" height="1066" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-boat-proposal.jpg" alt="Golden-hour proposal on the lake" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-kiss.jpg" alt="Engagement kiss portrait" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-ring-reveal.jpg" alt="She shows off the ring in a tall grass field after the proposal, engagement session in Mississippi" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-embrace.jpg" alt="Engaged couple embracing by the water" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-embrace.jpg" alt="Celebration embrace after the proposal" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-laugh.jpg" alt="Bride to be laughing in a blue dress at sunset, engagement photography at Sardis Lake" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-ring-detail.jpg" alt="Engagement ring detail" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cochrane-bridal-party.jpg" alt="Bridal party under the garden arch" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-ring-hands.jpg" alt="Engagement ring detail, hands held in a sunset field" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-chapel.jpg" alt="Engaged couple embracing in front of an ivy wall, engagement photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-ring.jpg" alt="Showing off the engagement ring" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cochrane-reception.jpg" alt="Wedding reception at golden hour" style="width:100%;height:auto;display:block;"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SENIORS -->
-    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
-      <div style="max-width:1280px;margin:0 auto;">
-        <div data-fade class="sec-head">
-          <h2>Senior photos</h2>
-          <p>Bold, editorial senior and family portraits at the Grove, the Walk of Champions and anywhere from Ole Miss to the Jackson metro.</p>
-          <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=seniors&amp;from=portfolio-seniors-photo">Book Seniors</a>
-            <a class="link-quiet" href="pricing-photo.html#seniors">Senior photo pricing</a>
-            <a class="link-quiet" href="senior-photographer-oxford-ms.html">Senior pictures in Oxford</a>
-            <a class="link-quiet" href="ole-miss-graduation-pictures.html">Ole Miss graduation pictures</a>
-          </div>
-        </div>
-        <div data-fade style="columns:clamp(180px,23vw,280px);column-gap:14px;">
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-stole.jpg" width="1066" height="1600" alt="Ole Miss graduate holding a navy cap and a Kappa Delta stole at midfield in Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-grove.jpg" alt="Graduate at The Grove sign, University of Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Saige-and-Morgan-Grad-2026-103-0cd83d59-1500.jpg" alt="College graduation portrait session, Class of 2026" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-34-0e3c5478-1500.jpg" alt="Editorial senior portrait photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-friends.jpg" alt="Senior session with friends" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-gown.jpg" width="1066" height="1600" alt="Ole Miss graduate in an open cap and gown on the field at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-5-347fb8af-1500.jpg" alt="Senior pictures session with a Mississippi senior portrait photographer" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-duo.jpg" alt="Senior portraits under the trees" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-toast.jpg" width="1066" height="1600" alt="Two friends toasting with champagne flutes at an Ole Miss graduation session" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-walk-of-champions.jpg" alt="Walk of Champions graduation portrait" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-jerseys.jpg" width="1066" height="1600" alt="Two graduates in matching red and navy Ole Miss number 10 jerseys on the stadium field" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-lyceum-seal.jpg" alt="Graduation portrait by the university seal" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-30-08504323-1500.jpg" alt="High school senior pictures, Oxford & Jackson, MS photographer" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-football.jpg" width="1066" height="1600" alt="Graduate in a red Ole Miss jersey catching a football at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-class.jpg" alt="Senior class group portrait" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-24-64ccc6f9-1500.jpg" alt="Senior portrait session outdoors in Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-jersey-friend.jpg" width="1066" height="1600" alt="Graduate and a friend in an Ole Miss number 10 jersey holding a football on the stadium field" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-champagne.jpg" width="1066" height="1600" alt="Two Ole Miss graduates spraying champagne in front of the stands at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-portrait.jpg" alt="Senior portrait in a suit" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-cap-toss.jpg" width="1066" height="1600" alt="Graduate tossing a cap toward the stands at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-38-2-fae7c1d0-1500.jpg" alt="Editorial senior photography by Samuel Long Productions" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Senior-Party-4.4.26-43-152b01fb-1500.jpg" alt="Senior celebration event photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-portrait.jpg" width="1066" height="1600" alt="Ole Miss graduate in a checked button-down smiling on the stadium field" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-hug.jpg" alt="Candid senior session moment" style="width:100%;height:auto;display:block;"></div>
-          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-stole-detail.jpg" width="1066" height="1600" alt="Navy graduation cap and Kappa Delta stole up close" style="width:100%;height:auto;display:block;"></div>
-        </div>
-      </div>
-    </section>
 
     <!-- GREEK LIFE -->
     <section id="greek" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
@@ -451,6 +373,41 @@
       </div>
     </section>
 
+    <!-- WEDDING/ENGAGEMENT. The id stays #weddings so the head script, portfolio.js and links from other pages keep landing here. -->
+    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
+      <div style="max-width:1280px;margin:0 auto;">
+        <div data-fade class="sec-head">
+          <h2>Wedding/Engagement photos</h2>
+          <p>Engagement sessions and surprise proposals in Oxford, Jackson and across Mississippi.</p>
+          <div class="sec-cta">
+            <a class="btn-book" href="contact.html?type=weddings&amp;from=portfolio-weddings-photo">Book Wedding/Engagement</a>
+            <a class="link-quiet" href="pricing-photo.html#weddings">Engagement photo pricing</a>
+          </div>
+        </div>
+        <div data-fade style="columns:clamp(180px,23vw,280px);column-gap:14px;">
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Cochrane_Wedding_426-f14e7ab0-1500.jpg" alt="Bride and groom portrait at a Mississippi wedding" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-proposal-kneel.jpg" alt="Surprise proposal at Sardis Lake, he kneels under a tree by the water at sunset, proposal photography in Mississippi" width="1600" height="1066" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/ES6A9365-c1b78538-1500.jpg" alt="Couple walking hand in hand during an engagement session in Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-kiss.jpg" alt="Newly engaged couple kissing in a golden field at sunset, engagement photography in north Mississippi" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-gazebo-proposal.jpg" alt="Surprise proposal at a lakeside gazebo" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-fountain-proposal.jpg" alt="Proposal by the fountain" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-sunset-reach.jpg" alt="Engaged couple holding hands at arm's length against the sunset at Sardis Lake" width="1600" height="1066" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-boat-proposal.jpg" alt="Golden-hour proposal on the lake" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-kiss.jpg" alt="Engagement kiss portrait" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-ring-reveal.jpg" alt="She shows off the ring in a tall grass field after the proposal, engagement session in Mississippi" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-embrace.jpg" alt="Engaged couple embracing by the water" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-embrace.jpg" alt="Celebration embrace after the proposal" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-laugh.jpg" alt="Bride to be laughing in a blue dress at sunset, engagement photography at Sardis Lake" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/evan-jensen-ring-detail.jpg" alt="Engagement ring detail" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cochrane-bridal-party.jpg" alt="Bridal party under the garden arch" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/jeb-ashlyn-ring-hands.jpg" alt="Engagement ring detail, hands held in a sunset field" width="1066" height="1600" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/sarabeth-nolan-chapel.jpg" alt="Engaged couple embracing in front of an ivy wall, engagement photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/clayton-isabelle-ring.jpg" alt="Showing off the engagement ring" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cochrane-reception.jpg" alt="Wedding reception at golden hour" style="width:100%;height:auto;display:block;"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- COMMERCIAL -->
     <section id="commercial" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
       <div style="max-width:1280px;margin:0 auto;">
@@ -482,6 +439,49 @@
       </div>
     </section>
 
+    <!-- SENIORS -->
+    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
+      <div style="max-width:1280px;margin:0 auto;">
+        <div data-fade class="sec-head">
+          <h2>Senior photos</h2>
+          <p>Bold, editorial senior and family portraits at the Grove, the Walk of Champions and anywhere from Ole Miss to the Jackson metro.</p>
+          <div class="sec-cta">
+            <a class="btn-book" href="contact.html?type=seniors&amp;from=portfolio-seniors-photo">Book Seniors</a>
+            <a class="link-quiet" href="pricing-photo.html#seniors">Senior photo pricing</a>
+            <a class="link-quiet" href="senior-photographer-oxford-ms.html">Senior pictures in Oxford</a>
+            <a class="link-quiet" href="ole-miss-graduation-pictures.html">Ole Miss graduation pictures</a>
+          </div>
+        </div>
+        <div data-fade style="columns:clamp(180px,23vw,280px);column-gap:14px;">
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-stole.jpg" width="1066" height="1600" alt="Ole Miss graduate holding a navy cap and a Kappa Delta stole at midfield in Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-grove.jpg" alt="Graduate at The Grove sign, University of Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Saige-and-Morgan-Grad-2026-103-0cd83d59-1500.jpg" alt="College graduation portrait session, Class of 2026" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-34-0e3c5478-1500.jpg" alt="Editorial senior portrait photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-friends.jpg" alt="Senior session with friends" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-gown.jpg" width="1066" height="1600" alt="Ole Miss graduate in an open cap and gown on the field at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-5-347fb8af-1500.jpg" alt="Senior pictures session with a Mississippi senior portrait photographer" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-duo.jpg" alt="Senior portraits under the trees" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-toast.jpg" width="1066" height="1600" alt="Two friends toasting with champagne flutes at an Ole Miss graduation session" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-walk-of-champions.jpg" alt="Walk of Champions graduation portrait" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-jerseys.jpg" width="1066" height="1600" alt="Two graduates in matching red and navy Ole Miss number 10 jerseys on the stadium field" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-lyceum-seal.jpg" alt="Graduation portrait by the university seal" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-30-08504323-1500.jpg" alt="High school senior pictures, Oxford & Jackson, MS photographer" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-football.jpg" width="1066" height="1600" alt="Graduate in a red Ole Miss jersey catching a football at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-class.jpg" alt="Senior class group portrait" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-24-64ccc6f9-1500.jpg" alt="Senior portrait session outdoors in Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-jersey-friend.jpg" width="1066" height="1600" alt="Graduate and a friend in an Ole Miss number 10 jersey holding a football on the stadium field" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-champagne.jpg" width="1066" height="1600" alt="Two Ole Miss graduates spraying champagne in front of the stands at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/toby-besze-portrait.jpg" alt="Senior portrait in a suit" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-cap-toss.jpg" width="1066" height="1600" alt="Graduate tossing a cap toward the stands at Vaught-Hemingway Stadium" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/SK-Senior-38-2-fae7c1d0-1500.jpg" alt="Editorial senior photography by Samuel Long Productions" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/pixieset/Senior-Party-4.4.26-43-152b01fb-1500.jpg" alt="Senior celebration event photography in Mississippi" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-portrait.jpg" width="1066" height="1600" alt="Ole Miss graduate in a checked button-down smiling on the stadium field" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" src="uploads/portfolio/cru-senior-hug.jpg" alt="Candid senior session moment" style="width:100%;height:auto;display:block;"></div>
+          <div style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/saige-morgan-grad-stole-detail.jpg" width="1066" height="1600" alt="Navy graduation cap and Kappa Delta stole up close" style="width:100%;height:auto;display:block;"></div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- BOOKING CTA -->
@@ -493,7 +493,7 @@
       <h2 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(48px,10vw,140px);">Let's book your shoot</h2>
       <p data-reveal data-delay="160" style="margin:22px 0 0;max-width:52ch;font-size:clamp(16px,1.8vw,20px);line-height:1.6;color:#e7e4df;font-weight:300;">Loved what you saw? Tell me about your vision and let's get a date on the calendar. I reply to every inquiry personally, usually within a day.</p>
       <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;">
-        <a id="cta-book" href="contact.html?type=weddings&amp;from=portfolio-closing-weddings-photo" style="text-decoration:none;color:#fff;background:var(--accent);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 34px var(--glow);">Book Wedding/Engagement</a>
+        <a id="cta-book" href="contact.html?type=greek&amp;from=portfolio-closing-greek-photo" style="text-decoration:none;color:#fff;background:var(--accent);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 34px var(--glow);">Book Greek Life</a>
         <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.35);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;">@samuellongproductions</a>
       </div>
     </div>
@@ -516,15 +516,15 @@
       </div>
     </div>
     <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
       <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
+      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
       <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
+      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
       <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
     </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering wedding films, senior portraits, Ole Miss Greek life, events and commercial work. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
+    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
     <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
     <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
       <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>

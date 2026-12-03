@@ -226,7 +226,7 @@
      without JavaScript every category shows */
   main section{display:none;}
   html.no-js main section{display:block;}
-  html:not([data-cat]) main section#weddings{display:block;}
+  html:not([data-cat]) main section#greek{display:block;}
   html[data-cat="weddings"] #weddings,html[data-cat="seniors"] #seniors,html[data-cat="greek"] #greek,html[data-cat="commercial"] #commercial{display:block;}
   /* Hero: title plus one line, short enough that the bar and the first piece share the first screen */
   .hero{min-height:min(56svh,620px);padding:clamp(120px,16vh,160px) var(--gutter) clamp(36px,6vh,60px);}
@@ -239,7 +239,7 @@
   .wf-tabs::-webkit-scrollbar{display:none;}
   .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
   .wf-tab:hover{color:var(--text);}
-  html:not([data-cat]) #wf-weddings,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
+  html:not([data-cat]) #wf-greek,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
   .wf-side{flex:0 0 auto;display:flex;align-items:center;gap:12px;}
   .wf-mode{display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.04);}
   .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 16px;transition:color .2s,background-color .2s;}
@@ -292,7 +292,7 @@
     <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.45;mix-blend-mode:screen;"></div>
     <div class="hero-copy">
       <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(54px,11vw,150px);">Video pricing</h1>
-      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:600px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Wedding films, senior hype films, Ole Miss Greek Life and recruitment films, and commercial video. Starting prices; I tailor the final scope to your project.</p>
+      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:600px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Ole Miss Greek Life and recruitment films, wedding films, commercial video and senior hype films. Starting prices; I tailor the final scope to your project.</p>
     </div>
   </header>
 
@@ -301,143 +301,23 @@
   <nav id="wayfinder" aria-label="Pricing categories and booking">
     <div class="wf-in">
       <div id="wf-tabs" class="wf-tabs" role="group" aria-label="Category">
-        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('weddings')">Weddings</button>
-        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
-        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('weddings')">Weddings</button>
         <button id="wf-commercial" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('commercial')">Commercial</button>
+        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
       </div>
       <div class="wf-side">
         <div class="wf-mode" role="group" aria-label="Video or photo">
           <a href="pricing-video.html" aria-current="page">Video</a>
           <a id="wf-other" href="pricing-photo.html#weddings">Photo</a>
         </div>
-        <a id="wf-book" class="wf-book" href="contact.html?type=weddings&amp;from=pricing-weddings-video">Book Weddings</a>
+        <a id="wf-book" class="wf-book" href="contact.html?type=greek&amp;from=pricing-greek-video">Book Greek Life</a>
       </div>
     </div>
   </nav>
 
   <!-- CATEGORIES: one open at a time, see html[data-cat] -->
   <main id="main">
-
-    <!-- 01 WEDDINGS (VIDEO) -->
-    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
-      <div style="max-width:1200px;margin:0 auto;">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
-          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
-            <img loading="lazy" src="uploads/portfolio/cochrane-reception.jpg" alt="Wedding reception filmed by a Mississippi wedding videographer" style="width:100%;height:100%;object-fit:cover;display:block;">
-          </div>
-          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
-            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
-              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Weddings</h2>
-            </div>
-            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">A cinematic film is the closest thing to living your wedding day twice. Serving Oxford, Jackson, and all of Mississippi, these packages are a starting point. I'll build a custom experience around your day. <a href="weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Watch the films and see how I work</a>.</p>
-            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $2,200</div>
-          </div>
-        </div>
-
-        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
-            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Wedding Videography</span>
-            <span style="flex:1;height:1px;background:var(--line);"></span>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essentials</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$2,200</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Six hours of coverage. A 3–5 minute cinematic highlight set to songs you pick, covering pre-ceremony, ceremony, and reception. Edited, color graded, delivered in 4K. One free revision.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Story</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$3,100</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Eight hours of coverage. A 4–6 minute film weaving in vows, speeches, and voiceovers with pro audio of the ceremony and toasts. Second videographer + drone where permitted. 4K, one revision.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Legacy</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$4,000</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Ten hours, my most complete coverage: a 4–6 min highlight plus full multi-camera ceremony film, pro audio, second videographer, drone, rehearsal dinner toasts, and a 30–60s social reel. 4K, two revisions.</p>
-            </article>
-          </div>
-          <div style="display:flex;align-items:center;gap:14px;margin:clamp(28px,4vh,40px) 0 22px;">
-            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Add-ons</span>
-            <span style="flex:1;height:1px;background:var(--line);"></span>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
-            <article style="display:flex;flex-direction:column;gap:10px;padding:clamp(18px,2.2vw,24px);border:1px solid var(--line);border-radius:10px;">
-              <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(18px,1.9vw,22px);">Ceremony film</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);line-height:1;color:var(--accent);white-space:nowrap;">+$550</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Your full ceremony as its own film, from two camera angles with professional audio of your vows and readings, plus a cut-down edit. Add it to Essentials or Story. Included in Legacy. <a href="wedding-ceremony-film.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">What a ceremony film includes</a>.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:10px;padding:clamp(18px,2.2vw,24px);border:1px solid var(--line);border-radius:10px;">
-              <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(18px,1.9vw,22px);">Rehearsal dinner toasts</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);line-height:1;color:var(--accent);white-space:nowrap;">+$450</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">I film the toasts at your rehearsal dinner with professional audio. Add it to Essentials or Story. Included in Legacy.</p>
-            </article>
-          </div>
-          <p style="margin:22px 0 0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Only want your ceremony filmed? <a href="contact.html?type=weddings&amp;from=pricing-ceremony-only" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ask me for a ceremony-only quote</a>.</p>
-          <p style="margin:10px 0 0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Planning your day? See <a href="wedding-day-timeline.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">how the hours lay out</a> and <a href="wedding-videographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">my answers to the questions couples ask</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 SENIORS (VIDEO) -->
-    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
-      <div style="max-width:1200px;margin:0 auto;">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
-          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
-            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
-              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Seniors</h2>
-            </div>
-            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Hype films and sports highlights for senior athletes, teams, and school programs, from recruiting reels to full cinematic season films, across the Jackson metro and Mississippi. <a href="seniors.html#hype-films" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Watch the hype films</a>.</p>
-            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $350</div>
-          </div>
-          <div data-fade style="display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(26px,3.4vw,44px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-            <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(26px,3vw,38px);">Custom hype films</h3>
-            <p style="margin:0;max-width:44ch;font-size:15px;line-height:1.7;color:var(--muted);font-weight:300;">Signing day, senior night, a team intro or a full season. Tell me the idea and I'll build a hype film around it.</p>
-            <a href="contact.html?type=seniors&amp;from=pricing-seniors-custom-hype" style="align-self:flex-start;text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Plan a custom hype film</a>
-          </div>
-        </div>
-
-        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
-            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Sports Highlights &amp; Hype Films</span>
-            <span style="flex:1;height:1px;background:var(--line);"></span>
-          </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Highlight</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A 1–2 minute recruiting-style highlight reel cut from your existing game film (Hudl, broadcast, or phone footage) with name &amp; number titles, licensed music, delivered widescreen + vertical. One revision.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Game Day</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$750</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">One game or senior night filmed from the sideline in 4K, capturing warm-ups, action, and atmosphere. A 60–90s cinematic hype reel, color graded and delivered within one week.</p>
-            </article>
-            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
-                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Season</h3>
-                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$1,800</span>
-              </div>
-              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">The full hype-film treatment: practice or game coverage (2 hrs) plus a dedicated media day (3 hrs), with drone where permitted. Deliverable: one 1–2 minute cinematic hype film in 4K, two revisions. Additional shoots billed separately.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- 03 GREEK LIFE (VIDEO) -->
     <section id="greek" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
@@ -507,6 +387,76 @@
               <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">4 hours of coverage with drone (weather permitting); a 30–60s cinematic highlight reel plus aerial footage, color grading, and custom music. +$175/hr additional.</p>
             </article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 WEDDINGS (VIDEO) -->
+    <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
+      <div style="max-width:1200px;margin:0 auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
+          <div data-fade style="overflow:hidden;border-radius:8px;aspect-ratio:16/11;background:var(--panel);">
+            <img loading="lazy" src="uploads/portfolio/cochrane-reception.jpg" alt="Wedding reception filmed by a Mississippi wedding videographer" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
+              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Weddings</h2>
+            </div>
+            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">A cinematic film is the closest thing to living your wedding day twice. Serving Oxford, Jackson, and all of Mississippi, these packages are a starting point. I'll build a custom experience around your day. <a href="weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Watch the films and see how I work</a>.</p>
+            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $2,200</div>
+          </div>
+        </div>
+
+        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
+            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Wedding Videography</span>
+            <span style="flex:1;height:1px;background:var(--line);"></span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Essentials</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$2,200</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Six hours of coverage. A 3–5 minute cinematic highlight set to songs you pick, covering pre-ceremony, ceremony, and reception. Edited, color graded, delivered in 4K. One free revision.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Story</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$3,100</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Eight hours of coverage. A 4–6 minute film weaving in vows, speeches, and voiceovers with pro audio of the ceremony and toasts. Second videographer + drone where permitted. 4K, one revision.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Legacy</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$4,000</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Ten hours, my most complete coverage: a 4–6 min highlight plus full multi-camera ceremony film, pro audio, second videographer, drone, rehearsal dinner toasts, and a 30–60s social reel. 4K, two revisions.</p>
+            </article>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;margin:clamp(28px,4vh,40px) 0 22px;">
+            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Add-ons</span>
+            <span style="flex:1;height:1px;background:var(--line);"></span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
+            <article style="display:flex;flex-direction:column;gap:10px;padding:clamp(18px,2.2vw,24px);border:1px solid var(--line);border-radius:10px;">
+              <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(18px,1.9vw,22px);">Ceremony film</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);line-height:1;color:var(--accent);white-space:nowrap;">+$550</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Your full ceremony as its own film, from two camera angles with professional audio of your vows and readings, plus a cut-down edit. Add it to Essentials or Story. Included in Legacy. <a href="wedding-ceremony-film.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">What a ceremony film includes</a>.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:10px;padding:clamp(18px,2.2vw,24px);border:1px solid var(--line);border-radius:10px;">
+              <div style="display:flex;align-items:baseline;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(18px,1.9vw,22px);">Rehearsal dinner toasts</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);line-height:1;color:var(--accent);white-space:nowrap;">+$450</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">I film the toasts at your rehearsal dinner with professional audio. Add it to Essentials or Story. Included in Legacy.</p>
+            </article>
+          </div>
+          <p style="margin:22px 0 0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Only want your ceremony filmed? <a href="contact.html?type=weddings&amp;from=pricing-ceremony-only" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ask me for a ceremony-only quote</a>.</p>
+          <p style="margin:10px 0 0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Planning your day? See <a href="wedding-day-timeline.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">how the hours lay out</a> and <a href="wedding-videographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">my answers to the questions couples ask</a>.</p>
         </div>
       </div>
     </section>
@@ -590,6 +540,56 @@
       </div>
     </section>
 
+    <!-- 02 SENIORS (VIDEO) -->
+    <section id="seniors" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg2);">
+      <div style="max-width:1200px;margin:0 auto;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,5vw,64px);align-items:center;margin-bottom:clamp(36px,6vh,64px);">
+          <div data-fade style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
+              <h2 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;font-size:clamp(38px,6vw,76px);">Seniors</h2>
+            </div>
+            <p style="margin:0;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Hype films and sports highlights for senior athletes, teams, and school programs, from recruiting reels to full cinematic season films, across the Jackson metro and Mississippi. <a href="seniors.html#hype-films" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Watch the hype films</a>.</p>
+            <div style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.04em;color:var(--text);">From $350</div>
+          </div>
+          <div data-fade style="display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(26px,3.4vw,44px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+            <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(26px,3vw,38px);">Custom hype films</h3>
+            <p style="margin:0;max-width:44ch;font-size:15px;line-height:1.7;color:var(--muted);font-weight:300;">Signing day, senior night, a team intro or a full season. Tell me the idea and I'll build a hype film around it.</p>
+            <a href="contact.html?type=seniors&amp;from=pricing-seniors-custom-hype" style="align-self:flex-start;text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Plan a custom hype film</a>
+          </div>
+        </div>
+
+        <div data-fade style="margin-top:clamp(28px,5vh,52px);">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:22px;">
+            <span style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);">Sports Highlights &amp; Hype Films</span>
+            <span style="flex:1;height:1px;background:var(--line);"></span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,1.8vw,22px);">
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Highlight</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$350</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A 1–2 minute recruiting-style highlight reel cut from your existing game film (Hudl, broadcast, or phone footage) with name &amp; number titles, licensed music, delivered widescreen + vertical. One revision.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Game Day</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$750</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">One game or senior night filmed from the sideline in 4K, capturing warm-ups, action, and atmosphere. A 60–90s cinematic hype reel, color graded and delivered within one week.</p>
+            </article>
+            <article style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:14px;">
+                <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);max-width:11ch;">Season</h3>
+                <span style="font-family:var(--font-display);font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--accent);white-space:nowrap;">$1,800</span>
+              </div>
+              <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">The full hype-film treatment: practice or game coverage (2 hrs) plus a dedicated media day (3 hrs), with drone where permitted. Deliverable: one 1–2 minute cinematic hype film in 4K, two revisions. Additional shoots billed separately.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <!-- CUSTOM QUOTE -->
@@ -623,15 +623,15 @@
       </div>
     </div>
     <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
       <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
+      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
       <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
+      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
       <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
     </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering wedding films, senior portraits, Ole Miss Greek life, events and commercial work. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
+    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
     <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
     <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
       <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>

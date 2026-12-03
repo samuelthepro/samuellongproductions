@@ -321,7 +321,7 @@
      without JavaScript every category shows */
   main section{display:none;}
   html.no-js main section{display:block;}
-  html:not([data-cat]) main section#weddings{display:block;}
+  html:not([data-cat]) main section#greek{display:block;}
   html[data-cat="weddings"] #weddings,html[data-cat="seniors"] #seniors,html[data-cat="greek"] #greek,html[data-cat="commercial"] #commercial{display:block;}
   /* Hero: title plus one line, short enough that the bar and the first piece share the first screen */
   .hero{min-height:min(56svh,620px);padding:clamp(120px,16vh,160px) var(--gutter) clamp(36px,6vh,60px);}
@@ -334,7 +334,7 @@
   .wf-tabs::-webkit-scrollbar{display:none;}
   .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:999px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
   .wf-tab:hover{color:var(--text);}
-  html:not([data-cat]) #wf-weddings,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
+  html:not([data-cat]) #wf-greek,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:#08080a;background:#f5f3ef;border-color:#f5f3ef;}
   .wf-side{flex:0 0 auto;display:flex;align-items:center;gap:12px;}
   .wf-mode{display:inline-flex;padding:3px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.04);}
   .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:8px 16px;transition:color .2s,background-color .2s;}
@@ -412,7 +412,7 @@
     <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.45;mix-blend-mode:screen;"></div>
     <div class="hero-copy">
       <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(54px,11vw,150px);">Video portfolio</h1>
-      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:560px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Wedding films, recruitment films, hype films and brand work across Mississippi.</p>
+      <p data-reveal data-delay="120" class="hero-sub" style="margin:16px 0 0;max-width:560px;font-size:clamp(15px,1.7vw,19px);line-height:1.6;color:#e7e4df;font-weight:300;">Recruitment films, wedding films, brand work and hype films across Mississippi.</p>
     </div>
     <button id="hero-bg-toggle" type="button" onclick="slpBgToggle()" aria-label="Play background video" style="position:absolute;right:clamp(20px,5vw,64px);bottom:clamp(16px,3vh,28px);z-index:3;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;cursor:pointer;color:#fff;background:rgba(8,8,10,.55);border:1px solid rgba(255,255,255,.35);border-radius:999px;backdrop-filter:blur(6px);">
       <svg data-icon="pause" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" style="display:none;"><rect x="2" y="1" width="3.5" height="12" rx="1"/><rect x="8.5" y="1" width="3.5" height="12" rx="1"/></svg>
@@ -425,17 +425,17 @@
   <nav id="wayfinder" aria-label="Portfolio categories and booking">
     <div class="wf-in">
       <div id="wf-tabs" class="wf-tabs" role="group" aria-label="Category">
-        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('weddings')">Weddings</button>
-        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
-        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-greek" class="wf-tab" type="button" aria-pressed="true" onclick="slpPick('greek')">Greek Life</button>
+        <button id="wf-weddings" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('weddings')">Weddings</button>
         <button id="wf-commercial" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('commercial')">Commercial</button>
+        <button id="wf-seniors" class="wf-tab" type="button" aria-pressed="false" onclick="slpPick('seniors')">Seniors</button>
       </div>
       <div class="wf-side">
         <div class="wf-mode" role="group" aria-label="Video or photo">
           <a href="portfolio-video.html" aria-current="page">Video</a>
           <a id="wf-other" href="portfolio-photo.html#weddings">Photo</a>
         </div>
-        <a id="wf-book" class="wf-book" href="contact.html?type=weddings&amp;from=portfolio-weddings-video">Book Weddings</a>
+        <a id="wf-book" class="wf-book" href="contact.html?type=greek&amp;from=portfolio-greek-video">Book Greek Life</a>
       </div>
     </div>
   </nav>
@@ -443,6 +443,58 @@
   <!-- CATEGORIES: one open at a time, see html[data-cat] -->
   <main id="main">
 
+
+    <!-- GREEK LIFE -->
+    <section id="greek" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
+      <div style="max-width:1280px;margin:0 auto;">
+        <div data-fade class="sec-head">
+          <h2>Greek Life films</h2>
+          <p><a href="sorority-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Recruitment films for Ole Miss sororities</a>, plus bid day recaps, formals, date parties and game day edits.</p>
+          <div class="sec-cta">
+            <a class="btn-book" href="contact.html?type=greek&amp;from=portfolio-greek-video">Book Greek Life</a>
+            <a class="link-quiet" href="pricing-video.html#greek">Greek Life video pricing</a>
+          </div>
+        </div>
+        <div style="display:grid;gap:clamp(28px,4vh,44px);">
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Chi Omega Greek Day recruitment film, Ole Miss" poster="uploads/video/chi-o-greek-day-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/chi-o-greek-day.mp4" type="video/mp4">
+                <track kind="captions" src="uploads/video/chi-o-greek-day.vtt" srclang="en" label="English">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Greek Day, Ole Miss Recruitment Film</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Chi Omega Sisterhood recruitment film, Ole Miss" poster="uploads/video/chi-o-sisterhood-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/chi-o-sisterhood.mp4" type="video/mp4">
+                <track kind="captions" src="uploads/video/chi-o-sisterhood.vtt" srclang="en" label="English">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Sisterhood, Ole Miss Recruitment Film</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Chi Omega Philanthropy film, Ole Miss" poster="uploads/video/greek-life-promo-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/greek-life-promo.mp4" type="video/mp4">
+                <track kind="captions" src="uploads/video/greek-life-promo.vtt" srclang="en" label="English">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Philanthropy, Ole Miss Sorority Film</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Tri Delta Philanthropy film, Ole Miss" poster="uploads/video/ddd-philanthropy-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/ddd-philanthropy.mp4" type="video/mp4">
+                <track kind="captions" src="uploads/video/ddd-philanthropy.vtt" srclang="en" label="English">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Tri Delta Philanthropy, Ole Miss Sorority Film</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- WEDDINGS -->
     <section id="weddings" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
@@ -484,6 +536,55 @@
           </div>
         </div>
         <!-- More wedding films (YouTube embeds) get added below this line -->
+      </div>
+    </section>
+
+    <!-- COMMERCIAL -->
+    <section id="commercial" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
+      <div style="max-width:1280px;margin:0 auto;">
+        <div data-fade class="sec-head">
+          <h2>Commercial films</h2>
+          <p>Brand films, real estate and FAA-certified aerial work that makes your business look the part, on the ground and in the air.</p>
+          <div class="sec-cta">
+            <a class="btn-book" href="contact.html?type=commercial&amp;from=portfolio-commercial-video">Book Commercial</a>
+            <a class="link-quiet" href="pricing-video.html#commercial">Commercial video pricing</a>
+          </div>
+        </div>
+        <div style="display:grid;gap:clamp(28px,4vh,44px);">
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Southern Outdoor Mobility brand campaign" poster="uploads/video/southern-outdoor-mobility-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/southern-outdoor-mobility.mp4" type="video/mp4">
+                <track kind="captions" src="uploads/video/southern-outdoor-mobility.vtt" srclang="en" label="English">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Southern Outdoor Mobility, brand campaign on the Pearl River</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Lee Michaels Fine Jewelry brand film" poster="uploads/video/lee-michaels-renaissance-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/lee-michaels-renaissance.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Lee Michaels Fine Jewelry, Renaissance, Ridgeland MS</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Arlington at Colony Park promo film" poster="uploads/video/commercial-promo-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/commercial-promo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Arlington at Colony Park, Samuel Long Productions</p>
+          </div>
+          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
+            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
+              <video controls preload="none" playsinline aria-label="Real estate and property film with drone aerials" poster="uploads/video/property-film-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
+                <source src="uploads/video/property-film.mp4" type="video/mp4">
+              </video>
+            </div>
+            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Property film, Samuel Long Productions</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -544,107 +645,6 @@
       </div>
     </section>
 
-    <!-- GREEK LIFE -->
-    <section id="greek" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
-      <div style="max-width:1280px;margin:0 auto;">
-        <div data-fade class="sec-head">
-          <h2>Greek Life films</h2>
-          <p><a href="sorority-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Recruitment films for Ole Miss sororities</a>, plus bid day recaps, formals, date parties and game day edits.</p>
-          <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=greek&amp;from=portfolio-greek-video">Book Greek Life</a>
-            <a class="link-quiet" href="pricing-video.html#greek">Greek Life video pricing</a>
-          </div>
-        </div>
-        <div style="display:grid;gap:clamp(28px,4vh,44px);">
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Chi Omega Greek Day recruitment film, Ole Miss" poster="uploads/video/chi-o-greek-day-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/chi-o-greek-day.mp4" type="video/mp4">
-                <track kind="captions" src="uploads/video/chi-o-greek-day.vtt" srclang="en" label="English">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Greek Day, Ole Miss Recruitment Film</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Chi Omega Sisterhood recruitment film, Ole Miss" poster="uploads/video/chi-o-sisterhood-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/chi-o-sisterhood.mp4" type="video/mp4">
-                <track kind="captions" src="uploads/video/chi-o-sisterhood.vtt" srclang="en" label="English">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Sisterhood, Ole Miss Recruitment Film</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Chi Omega Philanthropy film, Ole Miss" poster="uploads/video/greek-life-promo-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/greek-life-promo.mp4" type="video/mp4">
-                <track kind="captions" src="uploads/video/greek-life-promo.vtt" srclang="en" label="English">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Philanthropy, Ole Miss Sorority Film</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Tri Delta Philanthropy film, Ole Miss" poster="uploads/video/ddd-philanthropy-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/ddd-philanthropy.mp4" type="video/mp4">
-                <track kind="captions" src="uploads/video/ddd-philanthropy.vtt" srclang="en" label="English">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Tri Delta Philanthropy, Ole Miss Sorority Film</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMMERCIAL -->
-    <section id="commercial" style="padding:var(--sec-pad) var(--gutter);border-top:1px solid var(--line);background:var(--bg);">
-      <div style="max-width:1280px;margin:0 auto;">
-        <div data-fade class="sec-head">
-          <h2>Commercial films</h2>
-          <p>Brand films, real estate and FAA-certified aerial work that makes your business look the part, on the ground and in the air.</p>
-          <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=commercial&amp;from=portfolio-commercial-video">Book Commercial</a>
-            <a class="link-quiet" href="pricing-video.html#commercial">Commercial video pricing</a>
-          </div>
-        </div>
-        <div style="display:grid;gap:clamp(28px,4vh,44px);">
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Southern Outdoor Mobility brand campaign" poster="uploads/video/southern-outdoor-mobility-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/southern-outdoor-mobility.mp4" type="video/mp4">
-                <track kind="captions" src="uploads/video/southern-outdoor-mobility.vtt" srclang="en" label="English">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Southern Outdoor Mobility, brand campaign on the Pearl River</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Lee Michaels Fine Jewelry brand film" poster="uploads/video/lee-michaels-renaissance-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/lee-michaels-renaissance.mp4" type="video/mp4">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Lee Michaels Fine Jewelry, Renaissance, Ridgeland MS</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Arlington at Colony Park promo film" poster="uploads/video/commercial-promo-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/commercial-promo.mp4" type="video/mp4">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Arlington at Colony Park, Samuel Long Productions</p>
-          </div>
-          <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-            <div style="border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.5);">
-              <video controls preload="none" playsinline aria-label="Real estate and property film with drone aerials" poster="uploads/video/property-film-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
-                <source src="uploads/video/property-film.mp4" type="video/mp4">
-              </video>
-            </div>
-            <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Property film, Samuel Long Productions</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <!-- BOOKING CTA -->
@@ -656,7 +656,7 @@
       <h2 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(48px,10vw,140px);">Let's book your shoot</h2>
       <p data-reveal data-delay="160" style="margin:22px 0 0;max-width:52ch;font-size:clamp(16px,1.8vw,20px);line-height:1.6;color:#e7e4df;font-weight:300;">Loved what you saw? Tell me about your vision and let's get a date on the calendar. I reply to every inquiry personally, usually within a day.</p>
       <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px;">
-        <a id="cta-book" href="contact.html?type=weddings&amp;from=portfolio-closing-weddings-video" style="text-decoration:none;color:#fff;background:var(--accent);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 34px var(--glow);">Book Weddings</a>
+        <a id="cta-book" href="contact.html?type=greek&amp;from=portfolio-closing-greek-video" style="text-decoration:none;color:#fff;background:var(--accent);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 34px var(--glow);">Book Greek Life</a>
         <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.35);padding:17px 38px;border-radius:999px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;">@samuellongproductions</a>
       </div>
     </div>
@@ -679,15 +679,15 @@
       </div>
     </div>
     <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
       <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
+      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
       <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
+      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
       <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
       <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
     </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering wedding films, senior portraits, Ole Miss Greek life, events and commercial work. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
+    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
     <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
     <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
       <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>
