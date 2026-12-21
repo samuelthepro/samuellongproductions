@@ -333,8 +333,6 @@
   html{scroll-behavior:smooth;}
   body{margin:0;}
   @media (max-width:480px){
-    nav a{font-size:11px !important;letter-spacing:.12em !important;}
-    nav img{height:40px !important;}
   }
   
   .wordmark{font-family:var(--font-display);color:var(--text);text-transform:none;display:inline-block;line-height:1.08;}
@@ -363,24 +361,24 @@
   .wf-in{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px var(--gutter);}
   .wf-tabs{position:relative;display:flex;gap:6px;flex:1 1 auto;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;}
   .wf-tabs::-webkit-scrollbar{display:none;}
-  .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:2px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
+  .wf-tab{flex:0 0 auto;cursor:pointer;font-family:var(--font-body);font-size:17px;letter-spacing:0;text-transform:none;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:2px;padding:10px 16px;white-space:nowrap;transition:color .2s,background-color .2s,border-color .2s;}
   .wf-tab:hover{color:var(--text);}
   html:not([data-cat]) #wf-greek,html[data-cat="weddings"] #wf-weddings,html[data-cat="seniors"] #wf-seniors,html[data-cat="greek"] #wf-greek,html[data-cat="commercial"] #wf-commercial{color:var(--paper);background:var(--ink);border-color:var(--ink);}
   .wf-side{flex:0 0 auto;display:flex;align-items:center;gap:12px;}
   .wf-mode{display:inline-flex;padding:3px;border:1px solid rgba(35,32,29,.22);border-radius:2px;background:rgba(35,32,29,.04);}
-  .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:2px;padding:8px 16px;transition:color .2s,background-color .2s;}
+  .wf-mode button{cursor:pointer;font-family:var(--font-body);font-size:17px;letter-spacing:0;text-transform:none;color:var(--muted);background:transparent;border:0;border-radius:2px;padding:8px 16px;transition:color .2s,background-color .2s;}
   .wf-mode button:hover{color:var(--text);}
   .wf-mode button[aria-pressed="true"]{color:var(--paper);background:var(--ink);}
-  .wf-mode a{display:inline-block;text-decoration:none;font-family:var(--font-body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-radius:2px;padding:8px 16px;transition:color .2s,background-color .2s;}
+  .wf-mode a{display:inline-block;text-decoration:none;font-family:var(--font-body);font-size:17px;letter-spacing:0;text-transform:none;color:var(--muted);border-radius:2px;padding:8px 16px;transition:color .2s,background-color .2s;}
   .wf-mode a:hover{color:var(--text);}
   .wf-mode a[aria-current="page"]{color:var(--paper);background:var(--ink);}
-  .wf-book{text-decoration:none;color:var(--paper);background:var(--ink);padding:11px 20px;border-radius:2px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;}
+  .wf-book{text-decoration:none;color:var(--paper);background:var(--ink);padding:11px 20px;border-radius:2px;font-size:17px;letter-spacing:0;text-transform:none;white-space:nowrap;}
   /* Section headers: title, one sentence, one red Book button and one quiet pricing link */
   .sec-head{max-width:68ch;margin-bottom:clamp(28px,5vh,48px);}
   .sec-head h2{margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(34.4px,5.6vw,70.4px);}
   .sec-head p{margin:12px 0 0;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;}
   .sec-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:22px;}
-  .btn-book{text-decoration:none;color:var(--paper);background:var(--ink);padding:13px 24px;border-radius:2px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;}
+  .btn-book{text-decoration:none;color:var(--paper);background:var(--ink);padding:13px 24px;border-radius:2px;font-size:17px;letter-spacing:0;text-transform:none;white-space:nowrap;}
   .link-quiet{color:var(--muted);font-size:15px;letter-spacing:.03em;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(35,32,29,.3);}
   .link-quiet:hover{color:var(--text);text-decoration-color:var(--text);}
   /* SLP Media card at the end of the Greek Life photos */
@@ -388,14 +386,15 @@
   .slpm-copy{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;}
   .slpm-eyebrow{margin:0 0 14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);}
   .slpm-text{margin:0;max-width:34ch;font-size:clamp(19px,2vw,24px);line-height:1.55;color:var(--text);font-weight:400;}
-  .slpm-cta{margin-top:26px;display:inline-block;text-decoration:none;color:var(--text);border:1px solid rgba(35,32,29,.35);padding:13px 24px;border-radius:2px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;}
+  .slpm-cta{margin-top:26px;display:inline-block;text-decoration:none;color:var(--text);border:1px solid rgba(35,32,29,.35);padding:13px 24px;border-radius:2px;font-size:17px;letter-spacing:0;text-transform:none;white-space:nowrap;}
   .slpm-cta:hover{border-color:var(--text);color:var(--text);}
   .slpm-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--bg);}
   .slpm-grid img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;display:block;}
   @media (max-width:859px){
     .wf-in{flex-wrap:wrap;gap:6px 12px;padding:7px var(--gutter);}
     .wf-tabs{flex:0 0 calc(100% + 2 * var(--gutter));width:calc(100% + 2 * var(--gutter));margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter);}
-    .wf-tab{padding:8px 14px;}
+    .wf-tabs{gap:2px;}.wf-tab{padding:8px 9px;}
+    @media (max-width:480px){.wf-tabs{gap:0;padding:0 calc(var(--gutter) - 8px);}.wf-tab{font-size:16.5px;padding:8px;}}
     .wf-side{flex:1 1 100%;justify-content:space-between;}
     .slpm{grid-template-columns:1fr;}
     .slpm-grid{order:-1;}
@@ -517,7 +516,7 @@
           <h2>Wedding films</h2>
           <p>Cinematic wedding films from Oxford to the Jackson metro, edited to feel the way the day felt.</p>
           <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=weddings&amp;from=portfolio-weddings-video">Book Weddings</a>
+            <a class="btn-book" href="contact.html?type=weddings&amp;from=portfolio-weddings-video">Book your wedding</a>
             <a class="link-quiet" href="pricing-video.html#weddings">Wedding video pricing</a>
           </div>
         </div>
@@ -568,7 +567,7 @@
           <h2>Commercial films</h2>
           <p>Brand films, real estate and FAA-certified aerial work that makes your business look the part, on the ground and in the air.</p>
           <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=commercial&amp;from=portfolio-commercial-video">Book Commercial</a>
+            <a class="btn-book" href="contact.html?type=commercial&amp;from=portfolio-commercial-video">Book a shoot</a>
             <a class="link-quiet" href="pricing-video.html#commercial">Commercial video pricing</a>
           </div>
         </div>
@@ -634,7 +633,7 @@
           <h2>Senior films</h2>
           <p>Hype films, sports highlights and performances for schools across the Jackson metro and Mississippi.</p>
           <div class="sec-cta">
-            <a class="btn-book" href="contact.html?type=seniors&amp;from=portfolio-seniors-video">Book Seniors</a>
+            <a class="btn-book" href="contact.html?type=seniors&amp;from=portfolio-seniors-video">Book a session</a>
             <a class="link-quiet" href="pricing-video.html#seniors">Senior video pricing</a>
           </div>
         </div>
@@ -702,7 +701,7 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Event photography by <a href="https://slpmedia.pro/?src=slp-footer">SLP Media</a>, a brand of Samuel Long Productions LLC.</p><p>Oxford and Jackson, Mississippi, available for travel</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
+  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a videography and photography service for Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Event photography by <a href="https://slpmedia.pro/?src=slp-footer">SLP Media</a>, a brand of Samuel Long Productions LLC.</p><p>Oxford and Jackson, Mississippi, available for travel</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
 
 </div>
 </body>

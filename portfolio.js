@@ -11,6 +11,8 @@
   var CATS = ['greek', 'weddings', 'commercial', 'seniors']; // Samuel's priority order; the first one opens by default
   var LABELS = { weddings: 'Weddings', seniors: 'Seniors', greek: 'Greek Life', commercial: 'Commercial' };
   if (MODE === 'photo') LABELS.weddings = PAGE === 'pricing' ? 'Engagement' : 'Wedding/Engagement'; // photo packages are engagement sessions; the photo portfolio's first category is wedding/engagement photos
+  // What the Book buttons say after the word Book
+  var BOOK = { weddings: MODE === 'photo' ? 'a session' : 'your wedding', seniors: 'a session', greek: 'Greek Life', commercial: 'a shoot' };
   if (MODE === 'choose') LABELS.weddings = 'Weddings & engagements'; // photo opens engagements, video opens wedding films
   var REDUCE = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var HOLD = REDUCE; // the hero loop stays still under reduced motion or after the pause button
@@ -78,7 +80,7 @@
   if (MODE === 'choose') {
     var pre = preCat();
     var ask = document.getElementById('hero-ask');
-    if (pre && ask) ask.textContent = LABELS[pre] + ': photo or video? Pick one to start. You can switch at the top of either page any time.';
+    if (pre && ask) ask.textContent = LABELS[pre] + ': video or photo? Pick one to start. You can switch at the top of either page any time.';
     [].forEach.call(document.querySelectorAll('a.choice[data-mode]'), function (a) {
       if (pre) a.setAttribute('href', PAGE + '-' + a.getAttribute('data-mode') + '.html#' + pre);
       a.addEventListener('click', function () { track(PAGE + '-choice', { mode: a.getAttribute('data-mode') }); });
@@ -134,10 +136,10 @@
     });
     var book = document.getElementById('wf-book');
     // The category name sits in its own span so a page can drop it where the bar is too narrow for it
-    if (book) { book.innerHTML = 'Book<span class="wf-book-cat"> ' + LABELS[cat] + '</span>'; book.setAttribute('aria-label', 'Book ' + LABELS[cat]); book.setAttribute('href', 'contact.html?type=' + cat + '&from=' + PAGE + '-' + cat + '-' + MODE); }
+    if (book) { book.innerHTML = 'Book<span class="wf-book-cat"> ' + BOOK[cat] + '</span>'; book.setAttribute('aria-label', 'Book ' + BOOK[cat]); book.setAttribute('href', 'contact.html?type=' + cat + '&from=' + PAGE + '-' + cat + '-' + MODE); }
     // The closing CTA at the foot of the page follows the same category and mode
     var cta = document.getElementById('cta-book');
-    if (cta) { cta.textContent = 'Book ' + LABELS[cat]; cta.setAttribute('href', 'contact.html?type=' + cat + '&from=' + PAGE + '-closing-' + cat + '-' + MODE); }
+    if (cta) { cta.textContent = 'Book ' + BOOK[cat]; cta.setAttribute('href', 'contact.html?type=' + cat + '&from=' + PAGE + '-closing-' + cat + '-' + MODE); }
     // The link to the other page of the set keeps the category
     var other = document.getElementById('wf-other');
     if (other) other.setAttribute('href', PAGE + '-' + OTHER + '.html#' + cat);
