@@ -211,8 +211,8 @@
 <script defer src="site.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="uploads/portfolio/cochrane-reception.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/paper.css">
 <style>
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -221,19 +221,15 @@
     nav a{font-size:11px !important;letter-spacing:.12em !important;}
     nav img{height:40px !important;}
   }
-  :root{
-    --bg:#08080a;--bg2:#101013;--panel:#15151a;--text:#f5f3ef;--muted:#9c9aa0;
-    --line:rgba(255,255,255,.1);--accent:#d0021b;--glow:rgba(208,2,27,.5);
-    --font-display:'Bebas Neue',sans-serif;--font-body:'Sora',sans-serif;
-  }
+  
   section[id]{scroll-margin-top:100px;}
   @keyframes slpKenP{0%{transform:scale(1.02);}100%{transform:scale(1.14);}}
   @media (prefers-reduced-motion:reduce){ .ken{animation:none !important;} }
 h2{text-wrap:balance}
-  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:8px;background:#fff;color:#08080a;font-family:var(--font-body);font-size:14px;font-weight:600;text-decoration:none;}
+  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:2px;background:var(--paper-hi);color:var(--paper);font-family:var(--font-body);font-size:16px;font-weight:400;text-decoration:none;}
   .skip:focus{top:12px;outline:2px solid var(--accent);outline-offset:2px;}
   #main{scroll-margin-top:100px;}
-  a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto !important;}
     *,*::before,*::after{animation:none !important;transition:none !important;}
@@ -242,202 +238,158 @@ h2{text-wrap:balance}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="background:var(--bg);color:var(--text);font-family:var(--font-body);min-height:100vh;overflow-x:hidden;position:relative;">
+<div class="paper">
 
-  <div style="position:fixed;inset:0;z-index:9000;pointer-events:none;mix-blend-mode:overlay;opacity:.06;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);"></div>
-
-  <div id="progress" style="position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:10000;box-shadow:0 0 14px var(--glow);"></div>
-
-  <nav style="position:fixed;top:0;left:0;right:0;z-index:8000;display:flex;flex-direction:column;align-items:center;gap:9px;padding:14px clamp(20px,5vw,64px);border-bottom:1px solid var(--line);background:var(--bg);color:#fff;">
-    <a href="/" style="text-decoration:none;color:inherit;display:flex;align-items:center;">
-      <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:46px;width:auto;display:block;">
-    </a>
-    <div style="display:flex;align-items:center;gap:clamp(12px,3vw,34px);justify-content:center;flex-wrap:wrap;">
-      <a href="about.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">About</a>
-      <a href="portfolio.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Portfolio</a>
-      <a href="pricing.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Pricing</a>
-      <a href="contact.html" style="text-decoration:none;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--accent);padding:7px 15px;border-radius:999px;">Book</a>
-    </div>
-  </nav>
+  <header class="site-top"><nav class="nav" aria-label="Main"><div class="side"><a href="/about.html">About</a><a href="/portfolio.html">Portfolio</a><a href="/pricing.html">Pricing</a></div><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="136" height="76"></a><div class="side end"><a href="/contact.html">Book a date</a></div></nav></header>
 
   <main id="main">
-  <header style="position:relative;min-height:78svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(120px,18vh,170px) clamp(20px,5vw,64px) clamp(44px,8vh,80px);overflow:hidden;">
-    <div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
-      <img class="ken" src="uploads/portfolio/cochrane-reception.jpg" alt="Guests dancing with their arms around each other on a crowded dance floor under purple and blue party lights" width="1600" height="1066" fetchpriority="high" decoding="async" style="position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:center 40%;animation:slpKenP 24s ease-in-out infinite alternate;">
-    </div>
-    <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,4,6,.55) 0%,rgba(4,4,6,.35) 40%,rgba(4,4,6,.96) 100%);"></div>
-    <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.4;mix-blend-mode:screen;"></div>
-    <div style="position:relative;z-index:2;max-width:1100px;">
-      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(44px,9vw,120px);max-width:14ch;">Event photographer in Mississippi</h1>
-      <p data-reveal data-delay="140" style="margin:22px 0 0;max-width:620px;font-size:clamp(15px,1.7vw,19px);line-height:1.7;color:#e7e4df;font-weight:300;">I'm Samuel Long, an event photographer and videographer serving Oxford, MS and Madison, MS. With SLP Media, the event photography brand of Samuel Long Productions, I photograph corporate events and conferences, galas and fundraisers, holiday parties and Ole Miss chapter events in Oxford, in Jackson, MS and across Mississippi, and I can film a short recap video of the night too.</p>
+  <header class="phero has-fig"><div class="phero-in"><div class="phero-copy">
+    
+    
+    
+    <div style="position:relative;max-width:1100px;">
+      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(37.8px,5.9vw,79.2px);max-width:14ch;">Event photographer in Mississippi</h1>
+      <p data-reveal data-delay="140" style="margin:22px 0 0;max-width:620px;font-size:clamp(17px,1.8vw,21px);line-height:1.7;color:var(--muted);font-weight:400;">I'm Samuel Long, an event photographer and videographer serving Oxford, MS and Madison, MS. With SLP Media, the event photography brand of Samuel Long Productions, I photograph corporate events and conferences, galas and fundraisers, holiday parties and Ole Miss chapter events in Oxford, in Jackson, MS and across Mississippi, and I can film a short recap video of the night too.</p>
       <div data-reveal data-delay="220" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;">
-        <a href="contact.html?type=events&amp;from=event-photography" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Get a quote</a>
-        <a href="#work" style="text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.35);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;">See the work</a>
+        <a class="btn solid" href="contact.html?type=events&amp;from=event-photography">Get a quote</a>
+        <a class="btn line" href="#work">See the work</a>
       </div>
     </div>
-  </header>
+  </div><figure class="print hero-fig" data-fade><div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
+      <img class="ken" src="uploads/portfolio/cochrane-reception.jpg" alt="Guests dancing with their arms around each other on a crowded dance floor under purple and blue party lights" width="1600" height="1066" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;">
+    </div></figure></div></header>
 
-  <section id="events" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="events" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Events I photograph</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Big night or small gathering, on the Square, in the Grove, in a Jackson ballroom or at a house out in the county. Here's what I cover.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Events I photograph</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Big night or small gathering, on the Square, in the Grove, in a Jackson ballroom or at a house out in the county. Here's what I cover.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;">
-        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Parties and celebrations</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Birthdays, engagement parties, rehearsal dinners and showers, at a venue downtown or at home.</p>
+        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Parties and celebrations</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Birthdays, engagement parties, rehearsal dinners and showers, at a venue downtown or at home.</p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Galas and fundraisers</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Arrivals, the room, the speeches, the auction and the people you'll want to thank afterward. More on <a href="gala-fundraiser-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">gala and fundraiser photos in Mississippi</a>.</p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Galas and fundraisers</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Arrivals, the room, the speeches, the auction and the people you'll want to thank afterward. More on <a href="gala-fundraiser-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">gala and fundraiser photos in Mississippi</a>.</p>
         </article>
-        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Corporate events and conferences</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Keynotes, panels, awards dinners and networking at company events and conferences across Mississippi, with photos ready for your recap post, your website and next year's promotion. More on <a href="corporate-event-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">corporate event photos in Mississippi</a>.</p>
+        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Corporate events and conferences</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Keynotes, panels, awards dinners and networking at company events and conferences across Mississippi, with photos ready for your recap post, your website and next year's promotion. More on <a href="corporate-event-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">corporate event photos in Mississippi</a>.</p>
         </article>
-        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Game day and the Grove</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Tailgates in the Grove and game day gatherings for families, alumni groups and businesses hosting clients.</p>
+        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Game day and the Grove</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Tailgates in the Grove and game day gatherings for families, alumni groups and businesses hosting clients.</p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Graduation weekend</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Ole Miss graduation parties and family dinners. I also shoot <a href="seniors.html#ole-miss-graduation" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">cap and gown photos on campus</a> the same weekend.</p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Graduation weekend</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Ole Miss graduation parties and family dinners. I also shoot <a href="seniors.html#ole-miss-graduation" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">cap and gown photos on campus</a> the same weekend.</p>
         </article>
-        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">School and community events</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Dances, banquets, reunions, festivals and community events in Oxford, Lafayette County and the Jackson metro.</p>
+        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">School and community events</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Dances, banquets, reunions, festivals and community events in Oxford, Lafayette County and the Jackson metro.</p>
         </article>
-        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Holiday parties</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Company Christmas parties and holiday parties. Add the lighting package for posed photos at a backdrop, and put your company logo or the party name on the photo border. More on <a href="holiday-party-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">holiday party photos</a>.</p>
+        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Holiday parties</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Company Christmas parties and holiday parties. Add the lighting package for posed photos at a backdrop, and put your company logo or the party name on the photo border. More on <a href="holiday-party-photographer-mississippi.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">holiday party photos</a>.</p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Ole Miss chapter events</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Date parties, formals, pregames, bid days and parents weekend for Ole Miss sororities and fraternities, including Kappa Kappa Gamma's parents weekend in October 2026. More on <a href="ole-miss-date-party-formal-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">date party and formal photos</a> and <a href="ole-miss-parents-weekend-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">parents weekend photos</a>.</p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Ole Miss chapter events</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Date parties, formals, pregames, bid days and parents weekend for Ole Miss sororities and fraternities, including Kappa Kappa Gamma's parents weekend in October 2026. More on <a href="ole-miss-date-party-formal-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">date party and formal photos</a> and <a href="ole-miss-parents-weekend-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">parents weekend photos</a>.</p>
         </article>
       </div>
-      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;"><span style="color:var(--text);">Planning an event in Oxford, MS?</span> My SLP Media team works on the Square, in the Grove, on the Ole Miss campus and across Lafayette County, at venues such as The Jefferson, The Lyric, Harrison's, the Oxford Conference Center, The Inn at Ole Miss, Castle Hill and The Powerhouse, as well as chapter houses, campus spaces and private homes.</p>
-      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;"><span style="color:var(--text);">Planning an event in Jackson, MS?</span> I serve Madison, MS as well as Oxford, so my SLP Media team also covers Jackson, Madison, Ridgeland, Flowood and Brandon, at venues such as The Country Club of Jackson, The Westin Jackson, Duling Hall, The South Warehouse, the Mississippi Museum of Art, the Mississippi Trade Mart and The Ivy in Flowood. If I haven't worked in a room yet, I scout it or ask you for photos of it. Travel beyond about 30 miles of Oxford or Jackson is quoted.</p>
-      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;"><span style="color:var(--text);">Booking event photos?</span> They're booked as <a href="https://slpmedia.pro/packages?src=slp-events" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">event photography packages</a> from SLP Media, my event photography team, part of Samuel Long Productions LLC in Mississippi. Its site shows every package and the SelfSearch AI gallery, where guests find the photos they're in with one selfie. The team is sized by guest count: one photographer for a party of up to 100 guests, two photographers for up to 500 guests at one venue, and the full team of four photographers with a lighting package for bigger events. Every SLP Media event is booked right here.</p>
+      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;"><span style="color:var(--text);">Planning an event in Oxford, MS?</span> My SLP Media team works on the Square, in the Grove, on the Ole Miss campus and across Lafayette County, at venues such as The Jefferson, The Lyric, Harrison's, the Oxford Conference Center, The Inn at Ole Miss, Castle Hill and The Powerhouse, as well as chapter houses, campus spaces and private homes.</p>
+      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;"><span style="color:var(--text);">Planning an event in Jackson, MS?</span> I serve Madison, MS as well as Oxford, so my SLP Media team also covers Jackson, Madison, Ridgeland, Flowood and Brandon, at venues such as The Country Club of Jackson, The Westin Jackson, Duling Hall, The South Warehouse, the Mississippi Museum of Art, the Mississippi Trade Mart and The Ivy in Flowood. If I haven't worked in a room yet, I scout it or ask you for photos of it. Travel beyond about 30 miles of Oxford or Jackson is quoted.</p>
+      <p data-reveal style="margin:26px 0 0;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;"><span style="color:var(--text);">Booking event photos?</span> They're booked as <a href="https://slpmedia.pro/packages?src=slp-events" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">event photography packages</a> from SLP Media, my event photography team, part of Samuel Long Productions LLC in Mississippi. Its site shows every package and the SelfSearch AI gallery, where guests find the photos they're in with one selfie. The team is sized by guest count: one photographer for a party of up to 100 guests, two photographers for up to 500 guests at one venue, and the full team of four photographers with a lighting package for bigger events. Every SLP Media event is booked right here.</p>
       <div data-reveal style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
-        <a href="contact.html?type=events&amp;from=event-photography-quote" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Get a quote</a>
-        <a href="https://slpmedia.pro/packages?src=slp-events" style="text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.35);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;">See SLP Media packages</a>
+        <a class="btn solid" href="contact.html?type=events&amp;from=event-photography-quote">Get a quote</a>
+        <a class="btn line" href="https://slpmedia.pro/packages?src=slp-events">See SLP Media packages</a>
       </div>
     </div>
   </section>
 
-  <section id="work" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="work" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">From the events I've shot</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">A reception dance floor, a keynote in a full ballroom, a garden party under sailcloth tents, and two friends before a party in Oxford.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">From the events I've shot</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">A reception dance floor, a keynote in a full ballroom, a garden party under sailcloth tents, and two friends before a party in Oxford.</p>
       <div style="columns:2 300px;column-gap:14px;">
-        <div data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/pixieset/Cochrane_Wedding_454-8671c432-1500.jpg" width="1500" height="1000" alt="Couple slow dancing on a crowded dance floor lit in green and blue at an evening reception" style="width:100%;height:auto;display:block;"></div>
-        <div data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/portfolio/garden-party-stage.jpg" width="1066" height="1600" alt="Bass player performing on a stage under a white tent while guests mingle on the lawn at a garden party" style="width:100%;height:auto;display:block;"></div>
-        <div data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/pixieset/Mandi_Stanley_3.02.26PM-3f59da37-1500.jpeg" width="1500" height="766" alt="Keynote speaker on stage presenting to a full ballroom of guests seated at round tables" style="width:100%;height:auto;display:block;"></div>
-        <div data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/pixieset/Lucky-Me-Pregame-2026-39-ac8a1548-1500.jpg" width="1500" height="2250" alt="Two friends in green satin and olive dresses posing under a rainbow paper chain before a party in Oxford" style="width:100%;height:auto;display:block;"></div>
-        <div data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:8px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/pixieset/DJI_0344-2ffbe2fa-1500.jpg" width="1500" height="844" alt="Drone view of white sailcloth tents on a lawn with guests gathered underneath, red canopies to one side, and a gazebo and an old water tower in the trees behind" style="width:100%;height:auto;display:block;"></div>
+        <div class="mat" data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/pixieset/Cochrane_Wedding_454-8671c432-1500.jpg" width="1500" height="1000" alt="Couple slow dancing on a crowded dance floor lit in green and blue at an evening reception" style="width:100%;height:auto;display:block;"></div>
+        <div class="mat" data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/portfolio/garden-party-stage.jpg" width="1066" height="1600" alt="Bass player performing on a stage under a white tent while guests mingle on the lawn at a garden party" style="width:100%;height:auto;display:block;"></div>
+        <div class="mat" data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/pixieset/Mandi_Stanley_3.02.26PM-3f59da37-1500.jpeg" width="1500" height="766" alt="Keynote speaker on stage presenting to a full ballroom of guests seated at round tables" style="width:100%;height:auto;display:block;"></div>
+        <div class="mat" data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/pixieset/Lucky-Me-Pregame-2026-39-ac8a1548-1500.jpg" width="1500" height="2250" alt="Two friends in green satin and olive dresses posing under a rainbow paper chain before a party in Oxford" style="width:100%;height:auto;display:block;"></div>
+        <div class="mat" data-fade style="break-inside:avoid;margin:0 0 14px;border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/pixieset/DJI_0344-2ffbe2fa-1500.jpg" width="1500" height="844" alt="Drone view of white sailcloth tents on a lawn with guests gathered underneath, red canopies to one side, and a gazebo and an old water tower in the trees behind" style="width:100%;height:auto;display:block;"></div>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="how-it-works" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(28px,5vw,64px);align-items:center;">
         <div data-reveal>
-          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">How I cover an event</h2>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Before the event we go over the timeline, the people who need to be in the photos and any group shots you want. Then I work the room: candids, the details you planned, the speeches and the dance floor.</p>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">SLP Media does roaming event photography: we move through the whole event instead of staying parked at one backdrop, so the people across the room get covered, not only the ones in line. We're high energy on purpose. We hype up groups, pull people into shots and keep the room going, and we plan coverage ahead so no part of the night is left out.</p>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">For bigger events my SLP Media team brings two or four photographers. If you want video, I can film a short recap of the night, and I'm an FAA Part 107 certified drone pilot, so I can add aerials where the venue and the airspace allow it.</p>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Guests get their photos on their phones through SelfSearch AI, SLP Media's gallery that uses facial recognition. Your edited photos go on one private link that's easy to share. Each guest opens it in their phone's browser, takes one selfie and sees the photos they're in, with no app to install and no account to make, though the gallery may ask for an email before the first download. SelfSearch AI is built in house by Samuel Long Productions, not a third-party photo app, and privacy is designed in: each selfie is matched once, only against your event's gallery, and SLP Media never saves it. Anyone can opt out of matching or ask for a photo to come down. The gallery stays up for a year with free downloads and an optional PIN, and photos and face data are deleted 30 days after it closes, once any print orders are filled.</p>
-          <p style="margin:0;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Every SLP Media package also includes a custom branded photo template: a border or overlay with your logo and up to three lines of text, like the event name, the date or your theme, on the photos guests save. Sororities and fraternities can put their Greek letters or crest on the template when the chapter or its national office permits the artwork.</p>
+          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">How I cover an event</h2>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Before the event we go over the timeline, the people who need to be in the photos and any group shots you want. Then I work the room: candids, the details you planned, the speeches and the dance floor.</p>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">SLP Media does roaming event photography: we move through the whole event instead of staying parked at one backdrop, so the people across the room get covered, not only the ones in line. We're high energy on purpose. We hype up groups, pull people into shots and keep the room going, and we plan coverage ahead so no part of the night is left out.</p>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">For bigger events my SLP Media team brings two or four photographers. If you want video, I can film a short recap of the night, and I'm an FAA Part 107 certified drone pilot, so I can add aerials where the venue and the airspace allow it.</p>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Guests get their photos on their phones through SelfSearch AI, SLP Media's gallery that uses facial recognition. Your edited photos go on one private link that's easy to share. Each guest opens it in their phone's browser, takes one selfie and sees the photos they're in, with no app to install and no account to make, though the gallery may ask for an email before the first download. SelfSearch AI is built in house by Samuel Long Productions, not a third-party photo app, and privacy is designed in: each selfie is matched once, only against your event's gallery, and SLP Media never saves it. Anyone can opt out of matching or ask for a photo to come down. The gallery stays up for a year with free downloads and an optional PIN, and photos and face data are deleted 30 days after it closes, once any print orders are filled.</p>
+          <p style="margin:0;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Every SLP Media package also includes a custom branded photo template: a border or overlay with your logo and up to three lines of text, like the event name, the date or your theme, on the photos guests save. Sororities and fraternities can put their Greek letters or crest on the template when the chapter or its national office permits the artwork.</p>
         </div>
-        <div data-fade style="border-radius:10px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/about/samuel-camera-operator.jpg" width="1200" height="1600" alt="Samuel Long operating a cinema camera on a shoot" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;"></div>
+        <div class="mat" data-fade style="border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/about/samuel-camera-operator.jpg" width="1200" height="1600" alt="Samuel Long operating a cinema camera on a shoot" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;"></div>
       </div>
     </div>
   </section>
 
-  <section id="questions" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="questions" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 clamp(28px,4vh,44px);font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Event photography questions</h2>
+      <h2 data-reveal style="margin:0 0 clamp(28px,4vh,44px);font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Event photography questions</h2>
       <div style="display:grid;gap:0;max-width:880px;">
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">How much does an event photographer cost in Mississippi?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Event photos are booked as SLP Media packages, from my event photography team: one photographer for an hour at a party of up to 100 guests, two photographers for three hours at one venue for up to 500 guests, or four photographers for four hours with a lighting package. Every package includes the SelfSearch AI gallery and a custom branded photo template, and the prices are listed at <a href="https://slpmedia.pro/packages?src=slp-events" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">slpmedia.pro</a>. Video is quoted on its own. <a href="contact.html?type=events&amp;from=event-photography-quote" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Send me the date, the venue and a rough guest count</a> and I'll reply within a day.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">How much does an event photographer cost in Mississippi?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Event photos are booked as SLP Media packages, from my event photography team: one photographer for an hour at a party of up to 100 guests, two photographers for three hours at one venue for up to 500 guests, or four photographers for four hours with a lighting package. Every package includes the SelfSearch AI gallery and a custom branded photo template, and the prices are listed at <a href="https://slpmedia.pro/packages?src=slp-events" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">slpmedia.pro</a>. Video is quoted on its own. <a href="contact.html?type=events&amp;from=event-photography-quote" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Send me the date, the venue and a rough guest count</a> and I'll reply within a day.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Do you bring more than one photographer?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">For bigger events, yes. SLP Media packages come with one, two or four photographers, and I'll tell you which fits when you send your guest count. A second room can add a photographer.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Do you bring more than one photographer?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">For bigger events, yes. SLP Media packages come with one, two or four photographers, and I'll tell you which fits when you send your guest count. A second room can add a photographer.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Do you do roaming event photography?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. SLP Media does roaming event photography: we move through the whole event, from the arrivals to the dance floor, instead of staying parked at one backdrop. We bring high energy: we hype up groups, pull people into shots and keep the room going, and we plan coverage ahead so no part of the night is left out. For posed photos, the lighting package adds a lit backdrop station.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Do you do roaming event photography?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. SLP Media does roaming event photography: we move through the whole event, from the arrivals to the dance floor, instead of staying parked at one backdrop. We bring high energy: we hype up groups, pull people into shots and keep the room going, and we plan coverage ahead so no part of the night is left out. For posed photos, the lighting package adds a lit backdrop station.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Can you put our logo or Greek letters on the photos?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. Every SLP Media package includes a custom branded photo template, a border or overlay that puts your logo or your sorority or fraternity letters on the photos guests save, plus up to three lines of text like the event name, the date or your theme, beside the SLP Media mark. Greek letters and crests go on when the chapter or its national office permits the artwork.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Can you put our logo or Greek letters on the photos?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. Every SLP Media package includes a custom branded photo template, a border or overlay that puts your logo or your sorority or fraternity letters on the photos guests save, plus up to three lines of text like the event name, the date or your theme, beside the SLP Media mark. Greek letters and crests go on when the chapter or its national office permits the artwork.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Can you film the event too?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. I can film a short recap video alongside the photos and add drone footage where it's permitted. I'm an <a href="drone-photography-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">FAA Part 107 certified drone pilot</a>.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Can you film the event too?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. I can film a short recap video alongside the photos and add drone footage where it's permitted. I'm an <a href="drone-photography-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">FAA Part 107 certified drone pilot</a>.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">How do guests get their photos on their phones?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Guests get their photos on their phones through SelfSearch AI, SLP Media's facial recognition gallery. Your edited photos go on one private link you share with your guests, and each guest takes one selfie in their phone's browser and sees the photos they're in. I plan delivery within 2 days of the event (3 days for Monday to Thursday events), and your quote gives the date.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">How do guests get their photos on their phones?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Guests get their photos on their phones through SelfSearch AI, SLP Media's facial recognition gallery. Your edited photos go on one private link you share with your guests, and each guest takes one selfie in their phone's browser and sees the photos they're in. I plan delivery within 2 days of the event (3 days for Monday to Thursday events), and your quote gives the date.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Is the facial recognition gallery private?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">The selfies are. SelfSearch AI is built in house by Samuel Long Productions, not a third-party photo app, with privacy designed in. Each selfie is matched once, only against your event's gallery, and SLP Media never saves it. Anyone can opt out of matching or ask for a photo to come down, and photos and face data are deleted 30 days after the gallery closes, once any print orders are filled. The gallery itself is open to anyone with the link unless you add the optional PIN.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Is the facial recognition gallery private?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">The selfies are. SelfSearch AI is built in house by Samuel Long Productions, not a third-party photo app, with privacy designed in. Each selfie is matched once, only against your event's gallery, and SLP Media never saves it. Anyone can opt out of matching or ask for a photo to come down, and photos and face data are deleted 30 days after the gallery closes, once any print orders are filled. The gallery itself is open to anyone with the link unless you add the optional PIN.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Where in Mississippi do you photograph events?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Anywhere in Oxford, MS and around Ole Miss, from the Square and the Grove to chapter houses, private homes and venues out in Lafayette County. In the Jackson, MS metro I cover Jackson, Madison, Ridgeland, Flowood and Brandon, and I serve the rest of Mississippi too. Travel beyond about 30 miles of Oxford or Jackson is quoted.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Where in Mississippi do you photograph events?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Anywhere in Oxford, MS and around Ole Miss, from the Square and the Grove to chapter houses, private homes and venues out in Lafayette County. In the Jackson, MS metro I cover Jackson, Madison, Ridgeland, Flowood and Brandon, and I serve the rest of Mississippi too. Travel beyond about 30 miles of Oxford or Jackson is quoted.</p>
         </div>
       </div>
-      <p data-reveal style="margin:26px 0 0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">More answers: <a href="event-photographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">questions to ask an event photographer</a>, <a href="ole-miss-parents-weekend-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss parents weekend photos</a> and <a href="ole-miss-drone-rules.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">flying a drone at Ole Miss</a>.</p>
+      <p data-reveal style="margin:26px 0 0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">More answers: <a href="event-photographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">questions to ask an event photographer</a>, <a href="ole-miss-parents-weekend-photos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss parents weekend photos</a> and <a href="ole-miss-drone-rules.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">flying a drone at Ole Miss</a>.</p>
     </div>
   </section>
 
-  <section style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);overflow:hidden;text-align:center;">
-    <div style="position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 100%,var(--glow) 0%,transparent 60%);opacity:.35;"></div>
+  <section style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg2);overflow:hidden;text-align:center;">
+    
     <div style="position:relative;max-width:760px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);">Tell me about your event</h2>
-      <p data-reveal data-delay="120" style="margin:0 auto 28px;max-width:52ch;overflow-wrap:anywhere;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Send me the date, the venue and roughly how many people are coming, and I'll put together a quote. I read every message myself and usually reply within a day. You can also email <a href="mailto:samuel@samuellongproductions.com" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">samuel@samuellongproductions.com</a> or find me on <a href="https://www.instagram.com/samuellongproductions/" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Instagram</a>.</p>
-      <a data-reveal data-delay="200" href="contact.html?type=events&amp;from=event-photography" style="display:inline-block;text-decoration:none;color:#fff;background:var(--accent);padding:15px 30px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 26px var(--glow);">Get a quote</a>
+      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);">Tell me about your event</h2>
+      <p data-reveal data-delay="120" style="margin:0 auto 28px;max-width:52ch;overflow-wrap:anywhere;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Send me the date, the venue and roughly how many people are coming, and I'll put together a quote. I read every message myself and usually reply within a day. You can also email <a href="mailto:samuel@samuellongproductions.com" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">samuel@samuellongproductions.com</a> or find me on <a href="https://www.instagram.com/samuellongproductions/" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Instagram</a>.</p>
+      <a class="btn solid" data-reveal data-delay="200" href="contact.html?type=events&amp;from=event-photography">Get a quote</a>
     </div>
   </section>
   </main>
 
   <!-- FOOTER -->
-  <footer style="background:var(--bg);padding:clamp(48px,8vh,80px) clamp(20px,5vw,64px) 40px;border-top:1px solid var(--line);">
-    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end;">
-      <a href="/" style="text-decoration:none;display:flex;align-items:center;">
-        <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:76px;width:auto;display:block;">
-      </a>
-      <div style="display:flex;flex-wrap:wrap;gap:22px;">
-        <a href="pricing.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Pricing</a>
-        <a href="blog.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Blog</a>
-        <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Instagram</a>
-        <a href="https://www.youtube.com/@Samuellongproductions" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">YouTube</a>
-        <a href="https://www.linkedin.com/in/samuellong22/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">LinkedIn</a>
-        <a href="privacy.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Privacy</a>
-        <a href="terms.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Terms</a>
-      </div>
-    </div>
-    <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
-      <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
-      <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
-      <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
-    </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
-    <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
-    <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</span>
-    </div>
-  </footer>
+  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Event photography by <a href="https://slpmedia.pro/?src=slp-footer">SLP Media</a>, a brand of Samuel Long Productions LLC.</p><p>Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
 
 </div>
 

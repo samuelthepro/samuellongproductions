@@ -24,7 +24,8 @@
 <link rel="stylesheet" href="intake.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/paper.css">
 <style>
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -33,18 +34,14 @@
     nav a{font-size:11px !important;letter-spacing:.12em !important;}
     nav img{height:40px !important;}
   }
-  :root{
-    --bg:#08080a;--bg2:#101013;--panel:#15151a;--text:#f5f3ef;--muted:#9c9aa0;
-    --line:rgba(255,255,255,.1);--accent:#d0021b;--glow:rgba(208,2,27,.5);
-    --font-display:'Bebas Neue',sans-serif;--font-body:'Sora',sans-serif;
-  }
+  
   @keyframes slpKenP{0%{transform:scale(1.02);}100%{transform:scale(1.14);}}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 6px;}
-  .shots img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:#0e0e12;}
-  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:8px;background:#fff;color:#08080a;font-family:var(--font-body);font-size:14px;font-weight:600;text-decoration:none;}
+  .shots img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px;background:var(--paper-hi);}
+  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:2px;background:var(--paper-hi);color:var(--paper);font-family:var(--font-body);font-size:16px;font-weight:400;text-decoration:none;}
   .skip:focus{top:12px;outline:2px solid var(--accent);outline-offset:2px;}
   #main{scroll-margin-top:100px;}
-  a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto !important;}
     *,*::before,*::after{animation:none !important;transition:none !important;}
@@ -53,42 +50,28 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="background:var(--bg);color:var(--text);font-family:var(--font-body);min-height:100vh;overflow-x:hidden;position:relative;">
+<div class="paper">
 
-  <div style="position:fixed;inset:0;z-index:9000;pointer-events:none;mix-blend-mode:overlay;opacity:.06;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);"></div>
-
-  <div id="progress" style="position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:10000;box-shadow:0 0 14px var(--glow);"></div>
-
-  <nav style="position:fixed;top:0;left:0;right:0;z-index:8000;display:flex;flex-direction:column;align-items:center;gap:9px;padding:14px clamp(20px,5vw,64px);border-bottom:1px solid var(--line);background:var(--bg);color:#fff;">
-    <a href="/" style="text-decoration:none;color:inherit;display:flex;align-items:center;">
-      <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:46px;width:auto;display:block;">
-    </a>
-    <div style="display:flex;align-items:center;gap:clamp(12px,3vw,34px);justify-content:center;flex-wrap:wrap;">
-      <a href="about.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">About</a>
-      <a href="portfolio.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Portfolio</a>
-      <a href="pricing.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Pricing</a>
-      <a href="contact.html" style="text-decoration:none;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--accent);padding:7px 15px;border-radius:999px;">Book</a>
-    </div>
-  </nav>
+  <header class="site-top"><nav class="nav" aria-label="Main"><div class="side"><a href="/about.html">About</a><a href="/portfolio.html">Portfolio</a><a href="/pricing.html">Pricing</a></div><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="136" height="76"></a><div class="side end"><a href="/contact.html">Book a date</a></div></nav></header>
 
   <main id="main">
   <!-- HERO -->
-  <header style="position:relative;min-height:56svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(130px,18vh,170px) clamp(20px,5vw,64px) clamp(40px,7vh,70px);overflow:hidden;">
-    <div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
-      <div style="position:absolute;inset:-4%;background-image:url('uploads/pixieset/Saige-and-Morgan-Grad-2026-103-0cd83d59-1500.jpg');background-size:cover;background-position:center 58%;animation:slpKenP 24s ease-in-out infinite alternate;"></div>
+  <header class="phero has-fig"><div class="phero-in"><div class="phero-copy">
+    
+    
+    
+    <div style="position:relative;max-width:1100px;">
+      <h1 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(43px,6.6vw,87.1px);">Spring 2027 grad sessions</h1>
+      <p style="margin:22px 0 0;max-width:640px;font-size:clamp(17px,1.8vw,21px);line-height:1.7;color:var(--muted);font-weight:400;">Spring 2027 senior and grad sessions are booking now! Fill this out to get on my calendar, and I'll get back to you with open dates and next steps, usually within a day.</p>
+      <p style="margin:14px 0 0;max-width:640px;font-size:clamp(16px,1.6vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">It takes about a minute.</p>
     </div>
-    <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,4,6,.55) 0%,rgba(4,4,6,.45) 40%,rgba(4,4,6,.96) 100%);"></div>
-    <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.45;mix-blend-mode:screen;"></div>
-    <div style="position:relative;z-index:2;max-width:1100px;">
-      <h1 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(50px,10vw,132px);">Spring 2027 grad sessions</h1>
-      <p style="margin:22px 0 0;max-width:640px;font-size:clamp(15px,1.7vw,19px);line-height:1.7;color:#e7e4df;font-weight:300;">Spring 2027 senior and grad sessions are booking now! Fill this out to get on my calendar, and I'll get back to you with open dates and next steps, usually within a day.</p>
-      <p style="margin:14px 0 0;max-width:640px;font-size:clamp(14px,1.5vw,16px);line-height:1.7;color:#e7e4df;font-weight:300;">It takes about a minute.</p>
-    </div>
-  </header>
+  </div><figure class="print hero-fig" data-fade><div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
+      <div style="position:absolute;inset:0;background-image:url('uploads/pixieset/Saige-and-Morgan-Grad-2026-103-0cd83d59-1500.jpg');background-size:cover;background-position:center 58%;"></div>
+    </div></figure></div></header>
 
   <!-- FORM -->
   <section style="padding:clamp(48px,9vh,96px) clamp(20px,5vw,64px);background:var(--bg);">
-    <div style="max-width:760px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(24px,4vw,48px);">
+    <div style="max-width:760px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:clamp(24px,4vw,48px);">
       <div class="shots">
         <img src="uploads/portfolio/saige-morgan-grad-toast.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Two friends toasting with champagne flutes at an Ole Miss graduation session">
         <img src="uploads/portfolio/saige-morgan-grad-stole.jpg" width="1066" height="1600" loading="lazy" decoding="async" alt="Ole Miss graduate holding a navy cap and a Kappa Delta stole at midfield in Vaught-Hemingway Stadium">
@@ -177,27 +160,7 @@
   </main>
 
   <!-- FOOTER -->
-  <footer style="background:var(--bg);padding:clamp(48px,8vh,80px) clamp(20px,5vw,64px) 40px;border-top:1px solid var(--line);">
-    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end;">
-      <a href="/" style="text-decoration:none;display:flex;align-items:center;">
-        <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:76px;width:auto;display:block;">
-      </a>
-      <div style="display:flex;flex-wrap:wrap;gap:22px;">
-        <a href="pricing.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Pricing</a>
-        <a href="blog.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Blog</a>
-        <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Instagram</a>
-        <a href="https://www.youtube.com/@Samuellongproductions" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">YouTube</a>
-        <a href="https://www.linkedin.com/in/samuellong22/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">LinkedIn</a>
-        <a href="privacy.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Privacy</a>
-        <a href="terms.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Terms</a>
-      </div>
-    </div>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
-    <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">&copy; 2026 Samuel Long Productions</span>
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</span>
-    </div>
-  </footer>
+  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
 
 </div>
 

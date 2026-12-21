@@ -156,8 +156,8 @@
 <script defer src="site.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="uploads/video/clayton-isabelle-vows-poster.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/paper.css">
 <style>
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -166,19 +166,15 @@
     nav a{font-size:11px !important;letter-spacing:.12em !important;}
     nav img{height:40px !important;}
   }
-  :root{
-    --bg:#08080a;--bg2:#101013;--panel:#15151a;--text:#f5f3ef;--muted:#9c9aa0;
-    --line:rgba(255,255,255,.1);--accent:#d0021b;--glow:rgba(208,2,27,.5);
-    --font-display:'Bebas Neue',sans-serif;--font-body:'Sora',sans-serif;
-  }
+  
   section[id]{scroll-margin-top:100px;}
   @keyframes slpKenP{0%{transform:scale(1.02);}100%{transform:scale(1.14);}}
   @media (prefers-reduced-motion:reduce){ .ken{animation:none !important;} }
 h2{text-wrap:balance}
-  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:8px;background:#fff;color:#08080a;font-family:var(--font-body);font-size:14px;font-weight:600;text-decoration:none;}
+  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:2px;background:var(--paper-hi);color:var(--paper);font-family:var(--font-body);font-size:16px;font-weight:400;text-decoration:none;}
   .skip:focus{top:12px;outline:2px solid var(--accent);outline-offset:2px;}
   #main{scroll-margin-top:100px;}
-  a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto !important;}
     *,*::before,*::after{animation:none !important;transition:none !important;}
@@ -187,233 +183,189 @@ h2{text-wrap:balance}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="background:var(--bg);color:var(--text);font-family:var(--font-body);min-height:100vh;overflow-x:hidden;position:relative;">
+<div class="paper">
 
-  <div style="position:fixed;inset:0;z-index:9000;pointer-events:none;mix-blend-mode:overlay;opacity:.06;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);"></div>
-
-  <div id="progress" style="position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:10000;box-shadow:0 0 14px var(--glow);"></div>
-
-  <nav style="position:fixed;top:0;left:0;right:0;z-index:8000;display:flex;flex-direction:column;align-items:center;gap:9px;padding:14px clamp(20px,5vw,64px);border-bottom:1px solid var(--line);background:var(--bg);color:#fff;">
-    <a href="/" style="text-decoration:none;color:inherit;display:flex;align-items:center;">
-      <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:46px;width:auto;display:block;">
-    </a>
-    <div style="display:flex;align-items:center;gap:clamp(12px,3vw,34px);justify-content:center;flex-wrap:wrap;">
-      <a href="about.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">About</a>
-      <a href="portfolio.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Portfolio</a>
-      <a href="pricing.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Pricing</a>
-      <a href="contact.html" style="text-decoration:none;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--accent);padding:7px 15px;border-radius:999px;">Book</a>
-    </div>
-  </nav>
+  <header class="site-top"><nav class="nav" aria-label="Main"><div class="side"><a href="/about.html">About</a><a href="/portfolio.html">Portfolio</a><a href="/pricing.html">Pricing</a></div><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="136" height="76"></a><div class="side end"><a href="/contact.html">Book a date</a></div></nav></header>
 
   <main id="main">
-  <header style="position:relative;min-height:78svh;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(120px,18vh,170px) clamp(20px,5vw,64px) clamp(44px,8vh,80px);overflow:hidden;">
-    <div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
-      <img class="ken" src="uploads/video/clayton-isabelle-vows-poster.jpg" alt="Bride and groom holding hands as they say their vows in front of the officiant, under a wooden cross hung with pink and yellow flowers, with guests seated in the foreground" width="1280" height="720" fetchpriority="high" decoding="async" style="position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;object-position:55% 40%;animation:slpKenP 24s ease-in-out infinite alternate;">
-    </div>
-    <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,4,6,.55) 0%,rgba(4,4,6,.35) 40%,rgba(4,4,6,.96) 100%);"></div>
-    <div style="position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 85% 100%,var(--glow) 0%,transparent 55%);opacity:.4;mix-blend-mode:screen;"></div>
-    <div style="position:relative;z-index:2;max-width:1100px;">
-      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(44px,9vw,120px);max-width:14ch;">Ceremony-only wedding films</h1>
-      <p data-reveal data-delay="140" style="margin:22px 0 0;max-width:620px;font-size:clamp(15px,1.7vw,19px);line-height:1.7;color:#e7e4df;font-weight:300;">My ceremony-only film covers just your ceremony in Oxford, the Jackson metro or North Mississippi: two hours of coverage filmed from two camera angles, with mics on the groom and the officiant and a backup recording on camera. You get the full ceremony as a digital file and a cut-down version in a custom video book, usually within two weeks. I quote it on its own, and the same film is an add-on to my wedding packages.</p>
+  <header class="phero has-fig"><div class="phero-in"><div class="phero-copy">
+    
+    
+    
+    <div style="position:relative;max-width:1100px;">
+      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(37.8px,5.9vw,79.2px);max-width:14ch;">Ceremony-only wedding films</h1>
+      <p data-reveal data-delay="140" style="margin:22px 0 0;max-width:620px;font-size:clamp(17px,1.8vw,21px);line-height:1.7;color:var(--muted);font-weight:400;">My ceremony-only film covers just your ceremony in Oxford, the Jackson metro or North Mississippi: two hours of coverage filmed from two camera angles, with mics on the groom and the officiant and a backup recording on camera. You get the full ceremony as a digital file and a cut-down version in a custom video book, usually within two weeks. I quote it on its own, and the same film is an add-on to my wedding packages.</p>
       <div data-reveal data-delay="220" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;">
-        <a href="contact.html?type=weddings&amp;from=wedding-ceremony-film" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 18px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Check your date</a>
-        <a href="#films" style="text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.35);padding:13px 18px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;">Watch the vows</a>
+        <a class="btn solid" href="contact.html?type=weddings&amp;from=wedding-ceremony-film">Check your date</a>
+        <a class="btn line" href="#films">Watch the vows</a>
       </div>
     </div>
-  </header>
+  </div><figure class="print hero-fig" data-fade><div style="position:absolute;inset:0;z-index:0;overflow:hidden;">
+      <img class="ken" src="uploads/video/clayton-isabelle-vows-poster.jpg" alt="Bride and groom holding hands as they say their vows in front of the officiant, under a wooden cross hung with pink and yellow flowers, with guests seated in the foreground" width="1280" height="720" fetchpriority="high" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 40%;">
+    </div></figure></div></header>
 
-  <section id="films" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="films" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Clayton &amp; Isabelle's ceremony</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Turn your sound on for the vows: the groom and then the bride repeat them after the officiant, recorded on lavalier mics. The first kiss runs from the pronouncement to the applause, filmed from the back of the aisle.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Clayton &amp; Isabelle's ceremony</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Turn your sound on for the vows: the groom and then the bride repeat them after the officiant, recorded on lavalier mics. The first kiss runs from the pronouncement to the applause, filmed from the back of the aisle.</p>
       <div data-fade style="max-width:1000px;margin:0 auto;width:100%;">
-        <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;">
+        <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;">
           <video controls preload="none" playsinline aria-label="Clayton and Isabelle ceremony film, vows" poster="uploads/video/clayton-isabelle-vows-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
             <source src="uploads/video/clayton-isabelle-vows.mp4" type="video/mp4">
             <track kind="captions" src="uploads/video/clayton-isabelle-vows.vtt" srclang="en" label="English">
           </video>
         </div>
-        <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, vows, 1:12</p>
+        <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, vows, 1:12</p>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(24px,3vw,36px);max-width:1000px;margin:clamp(28px,4vh,44px) auto 0;">
         <div data-fade style="width:100%;">
-          <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;">
+          <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;">
             <video controls preload="none" playsinline aria-label="Clayton and Isabelle ceremony film, first kiss" poster="uploads/video/clayton-isabelle-first-kiss-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
               <source src="uploads/video/clayton-isabelle-first-kiss.mp4" type="video/mp4">
               <track kind="captions" src="uploads/video/clayton-isabelle-first-kiss.vtt" srclang="en" label="English">
             </video>
           </div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, first kiss, 0:26</p>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, first kiss, 0:26</p>
         </div>
         <div data-fade data-delay="120" style="width:100%;">
-          <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;">
+          <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;">
             <video controls preload="none" playsinline aria-label="Clayton and Isabelle ceremony film, bride's entrance" poster="uploads/video/clayton-isabelle-ceremony-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
               <source src="uploads/video/clayton-isabelle-ceremony.mp4" type="video/mp4">
               <track kind="captions" src="uploads/video/clayton-isabelle-ceremony.vtt" srclang="en" label="English">
             </video>
           </div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, bride's entrance, 0:57</p>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Clayton &amp; Isabelle, bride's entrance, 0:57</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="how-i-film" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="how-i-film" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(28px,5vw,64px);align-items:center;">
         <div data-reveal>
-          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">How I film a ceremony</h2>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">You can see both camera angles in Clayton &amp; Isabelle's vows: a tighter one up front, off to the side, and a wide one from the back of the center aisle. Some churches only allow video from the back of the church. The published rules I've checked are <a href="#church-rules" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">further down this page</a>.</p>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">For audio, mics go on the groom and the officiant, and I also record a backup on camera, so the sound is collected two ways. When a church doesn't allow mics on the wedding party, I rely on the on-camera recording.</p>
-          <p style="margin:0;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">I typically skip the rehearsal. We set your two hours around the ceremony on our planning call, and on the day I work alongside your planner and photographer. To see where the ceremony sits in a full day of coverage, read <a href="wedding-day-timeline.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">planning your wedding day timeline</a>.</p>
+          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">How I film a ceremony</h2>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">You can see both camera angles in Clayton &amp; Isabelle's vows: a tighter one up front, off to the side, and a wide one from the back of the center aisle. Some churches only allow video from the back of the church. The published rules I've checked are <a href="#church-rules" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">further down this page</a>.</p>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">For audio, mics go on the groom and the officiant, and I also record a backup on camera, so the sound is collected two ways. When a church doesn't allow mics on the wedding party, I rely on the on-camera recording.</p>
+          <p style="margin:0;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">I typically skip the rehearsal. We set your two hours around the ceremony on our planning call, and on the day I work alongside your planner and photographer. To see where the ceremony sits in a full day of coverage, read <a href="wedding-day-timeline.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">planning your wedding day timeline</a>.</p>
         </div>
         <div data-fade>
-          <div style="border-radius:10px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/wedding-day/kendall-steven-ceremony-vows.jpg" width="1600" height="900" alt="Bride and groom holding hands in front of their officiant under a wooden arch draped in pale blue fabric, with groomsmen in black suits and bridesmaids in light blue on either side, on a brick patio" style="width:100%;height:auto;display:block;"></div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Kendall &amp; Steven, from their wedding film</p>
+          <div class="mat" style="border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/wedding-day/kendall-steven-ceremony-vows.jpg" width="1600" height="900" alt="Bride and groom holding hands in front of their officiant under a wooden arch draped in pale blue fabric, with groomsmen in black suits and bridesmaids in light blue on either side, on a brick patio" style="width:100%;height:auto;display:block;"></div>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Kendall &amp; Steven, from their wedding film</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="what-you-get" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="what-you-get" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">What you get</h2>
-      <p data-reveal data-delay="120" style="margin:0;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Your ceremony film comes two ways: the full ceremony as a 4K download from a private gallery link, and a cut-down version loaded into a custom video book. Both are edited from the two camera angles and the audio I record. I do all the editing in-house, and it's usually ready within two weeks.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">What you get</h2>
+      <p data-reveal data-delay="120" style="margin:0;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Your ceremony film comes two ways: the full ceremony as a 4K download from a private gallery link, and a cut-down version loaded into a custom video book. Both are edited from the two camera angles and the audio I record. I do all the editing in-house, and it's usually ready within two weeks.</p>
       <div data-reveal style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
-        <a href="contact.html?type=weddings&amp;from=wedding-ceremony-film-quote" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Get a quote</a>
+        <a class="btn solid" href="contact.html?type=weddings&amp;from=wedding-ceremony-film-quote">Get a quote</a>
       </div>
     </div>
   </section>
 
-  <section id="compare" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="compare" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(28px,5vw,64px);align-items:center;">
         <div data-reveal>
-          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Ceremony film or highlight film</h2>
-          <p style="margin:0 0 16px;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Essentials, Story and Legacy cover six, eight and ten hours. Essentials and Story put your ceremony inside a highlight film: 3 to 5 minutes in Essentials, 4 to 6 in Story. Legacy gives you both: a 4 to 6 minute highlight and the full ceremony film. On Essentials or Story, the full ceremony film is an add-on.</p>
-          <p style="margin:0;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">You can <a href="weddings.html#packages" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">compare all three wedding film packages</a>, and <a href="pricing-video.html#weddings" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">wedding film pricing</a> is on my pricing page. Kendall &amp; Steven's and Julie &amp; Brent's highlight films are on my <a href="weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Oxford and Jackson weddings page</a>.</p>
+          <h2 style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Ceremony film or highlight film</h2>
+          <p style="margin:0 0 16px;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Essentials, Story and Legacy cover six, eight and ten hours. Essentials and Story put your ceremony inside a highlight film: 3 to 5 minutes in Essentials, 4 to 6 in Story. Legacy gives you both: a 4 to 6 minute highlight and the full ceremony film. On Essentials or Story, the full ceremony film is an add-on.</p>
+          <p style="margin:0;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">You can <a href="weddings.html#packages" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">compare all three wedding film packages</a>, and <a href="pricing-video.html#weddings" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">wedding film pricing</a> is on my pricing page. Kendall &amp; Steven's and Julie &amp; Brent's highlight films are on my <a href="weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Oxford and Jackson weddings page</a>.</p>
         </div>
         <div data-fade>
-          <div style="border-radius:10px;overflow:hidden;background:var(--panel);"><img loading="lazy" decoding="async" src="uploads/wedding-day/kendall-steven-first-dance.jpg" width="1600" height="900" alt="Bride and groom dancing close in a brick reception hall while family members watch, with a food table behind them" style="width:100%;height:auto;display:block;"></div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Kendall &amp; Steven, from their highlight film</p>
+          <div class="mat" style="border-radius:2px;overflow:hidden;"><img loading="lazy" decoding="async" src="uploads/wedding-day/kendall-steven-first-dance.jpg" width="1600" height="900" alt="Bride and groom dancing close in a brick reception hall while family members watch, with a food table behind them" style="width:100%;height:auto;display:block;"></div>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Kendall &amp; Steven, from their highlight film</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="church-rules" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="church-rules" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:18ch;">Church and chapel rules that decide where the cameras go</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Here's what a few Oxford and Jackson metro churches and chapels publish about cameras and mics. It's not a list of places I've filmed, and policies change, so check your church's current rules too. Rules checked September 2026.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:18ch;">Church and chapel rules that decide where the cameras go</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Here's what a few Oxford and Jackson metro churches and chapels publish about cameras and mics. It's not a list of places I've filmed, and policies change, so check your church's current rules too. Rules checked September 2026.</p>
 
-      <h3 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;color:#fff;font-size:clamp(26px,3.2vw,40px);">Oxford</h3>
+      <h3 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(24.7px,2.6vw,38px);">Oxford</h3>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;align-items:start;">
-        <article data-fade style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">Paris-Yates Chapel, Ole Miss</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Cameras:</strong> "Balcony access is not permitted, even to photographers during the ceremony." The podiums and all other furniture are permanent and cannot be moved. Only the altar table and the large chairs on the stage can be moved. No tape of any kind may be used on the floors, including to mark positions.</p>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Mics and sound:</strong> Two built-in microphones sit at the permanent podiums and are turned on by University staff for the rehearsal and the wedding. Music plays through the chapel's Bluetooth-compatible system from a cellphone, and the wedding party runs it.</p>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Bells:</strong> They chime automatically on the hour and half-hour unless silenced by request, so ask for that if they would land during your vows.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Source: <a href="https://www.outreach.olemiss.edu/chapel/weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Paris-Yates Chapel weddings page</a></p>
+        <article data-fade style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">Paris-Yates Chapel, Ole Miss</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Cameras:</strong> "Balcony access is not permitted, even to photographers during the ceremony." The podiums and all other furniture are permanent and cannot be moved. Only the altar table and the large chairs on the stage can be moved. No tape of any kind may be used on the floors, including to mark positions.</p>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Mics and sound:</strong> Two built-in microphones sit at the permanent podiums and are turned on by University staff for the rehearsal and the wedding. Music plays through the chapel's Bluetooth-compatible system from a cellphone, and the wedding party runs it.</p>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Bells:</strong> They chime automatically on the hour and half-hour unless silenced by request, so ask for that if they would land during your vows.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Source: <a href="https://www.outreach.olemiss.edu/chapel/weddings.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Paris-Yates Chapel weddings page</a></p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">St. John the Evangelist Catholic Church</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Cameras:</strong> The parish wedding guidelines (updated December 4, 2025) say photographers must consult the parish wedding coordinator in advance and may not enter the sanctuary near the altar.</p>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Diocese policy:</strong> St. John's is in the Catholic Diocese of Jackson, whose policy (updated 2014) says photographers should never be in the sanctuary or near the altar before, during and after the ceremony.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Sources: <a href="https://stjohnoxford.org/assets/pdf/additional/WeddingGuidelines202204-12.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">St. John's wedding guidelines</a> and <a href="https://jacksondiocese.org/clergy-resources" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Diocese of Jackson clergy resources</a></p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">St. John the Evangelist Catholic Church</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Cameras:</strong> The parish wedding guidelines (updated December 4, 2025) say photographers must consult the parish wedding coordinator in advance and may not enter the sanctuary near the altar.</p>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Diocese policy:</strong> St. John's is in the Catholic Diocese of Jackson, whose policy (updated 2014) says photographers should never be in the sanctuary or near the altar before, during and after the ceremony.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Sources: <a href="https://stjohnoxford.org/assets/pdf/additional/WeddingGuidelines202204-12.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">St. John's wedding guidelines</a> and <a href="https://jacksondiocese.org/clergy-resources" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Diocese of Jackson clergy resources</a></p>
         </article>
-        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">First Presbyterian Church of Oxford</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Cameras:</strong> The church's wedding policy (revised August 26, 2021) allows photography and videography only from the rear of the church during the service. So both of my camera angles would be at the rear.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Source: <a href="https://fpcoxford.net/wp-content/uploads/2024/10/Wedding-Policy-Revised-08.26.2021.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">First Presbyterian wedding policy</a></p>
+        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">First Presbyterian Church of Oxford</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Cameras:</strong> The church's wedding policy (revised August 26, 2021) allows photography and videography only from the rear of the church during the service. So both of my camera angles would be at the rear.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Source: <a href="https://fpcoxford.net/wp-content/uploads/2024/10/Wedding-Policy-Revised-08.26.2021.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">First Presbyterian wedding policy</a></p>
         </article>
       </div>
 
-      <h3 data-reveal style="margin:clamp(40px,6vh,64px) 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;color:#fff;font-size:clamp(26px,3.2vw,40px);">Jackson metro</h3>
+      <h3 data-reveal style="margin:clamp(40px,6vh,64px) 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(24.7px,2.6vw,38px);">Jackson metro</h3>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;align-items:start;">
-        <article data-fade style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">St. Andrew's Episcopal Cathedral</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Cameras and mics:</strong> Video may be recorded only from the back of the center aisle. TV monitors, lights and cabling of any kind are not allowed, and neither are microphones on the wedding party. Guests may not take photos or video from the pews.</p>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Audio:</strong> With no mics allowed on the wedding party, your vows would come from my on-camera recording at the back of the center aisle.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Source: <a href="https://standrews.ms/wp-content/uploads/2021/12/PHOTOGRAPHY-AND-VIDEOGRAPHY.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">St. Andrew's photography and videography standards</a></p>
+        <article data-fade style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">St. Andrew's Episcopal Cathedral</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Cameras and mics:</strong> Video may be recorded only from the back of the center aisle. TV monitors, lights and cabling of any kind are not allowed, and neither are microphones on the wedding party. Guests may not take photos or video from the pews.</p>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Audio:</strong> With no mics allowed on the wedding party, your vows would come from my on-camera recording at the back of the center aisle.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Source: <a href="https://standrews.ms/wp-content/uploads/2021/12/PHOTOGRAPHY-AND-VIDEOGRAPHY.pdf" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">St. Andrew's photography and videography standards</a></p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">First Baptist Jackson</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Vendor guidelines:</strong> All wedding vendors must review and accept the church's vendor guidelines. Videographers have their own set, separate from the photographers', and I'd accept them before your wedding.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Source: <a href="https://www.firstbaptistjackson.org/plan-your-wedding/" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">First Baptist Jackson wedding planning page</a></p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">First Baptist Jackson</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Vendor guidelines:</strong> All wedding vendors must review and accept the church's vendor guidelines. Videographers have their own set, separate from the photographers', and I'd accept them before your wedding.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Source: <a href="https://www.firstbaptistjackson.org/plan-your-wedding/" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">First Baptist Jackson wedding planning page</a></p>
         </article>
-        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);color:#fff;">Catholic parishes in the Jackson metro</h4>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;"><strong style="color:var(--text);font-weight:500;">Diocese policy:</strong> The same Diocese of Jackson policy as St. John's above applies here.</p>
-          <p style="margin:4px 0 0;font-size:13px;line-height:1.6;color:var(--muted);font-weight:300;">Source: <a href="https://jacksondiocese.org/clergy-resources" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Diocese of Jackson clergy resources</a></p>
+        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <h4 style="margin:0 0 2px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);color:var(--text);">Catholic parishes in the Jackson metro</h4>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;"><strong style="color:var(--text);font-weight:400;">Diocese policy:</strong> The same Diocese of Jackson policy as St. John's above applies here.</p>
+          <p style="margin:4px 0 0;font-size:15px;line-height:1.6;color:var(--muted);font-weight:400;">Source: <a href="https://jacksondiocese.org/clergy-resources" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Diocese of Jackson clergy resources</a></p>
         </article>
       </div>
-      <p data-reveal style="margin:26px 0 0;max-width:70ch;font-size:14px;line-height:1.7;color:var(--muted);font-weight:300;">If your church isn't listed, ask the office for its wedding or vendor policy and send it along when you check your date.</p>
+      <p data-reveal style="margin:26px 0 0;max-width:70ch;font-size:16px;line-height:1.7;color:var(--muted);font-weight:400;">If your church isn't listed, ask the office for its wedding or vendor policy and send it along when you check your date.</p>
     </div>
   </section>
 
-  <section id="questions" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="questions" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 clamp(28px,4vh,44px);font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Ceremony film questions</h2>
+      <h2 data-reveal style="margin:0 0 clamp(28px,4vh,44px);font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Ceremony film questions</h2>
       <div style="display:grid;gap:0;max-width:880px;">
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">How long is the ceremony film?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">The full ceremony film runs as long as your ceremony, usually 20 to 40 minutes, and the cut-down version goes in your video book.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">How long is the ceremony film?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">The full ceremony film runs as long as your ceremony, usually 20 to 40 minutes, and the cut-down version goes in your video book.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Is the full ceremony just raw footage?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">No, it's an edit, not a raw file. If you're asking because you want the raw footage, <a href="wedding-videographer-questions.html#raw-footage" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">my raw footage policy</a> is on my questions page.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Is the full ceremony just raw footage?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">No, it's an edit, not a raw file. If you're asking because you want the raw footage, <a href="wedding-videographer-questions.html#raw-footage" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">my raw footage policy</a> is on my questions page.</p>
         </div>
         <div data-reveal style="padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.9vw,20px);line-height:1.4;color:#fff;">Is the ceremony film in Legacy the same film?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. Legacy already includes the full ceremony film, so there's nothing to add. On Essentials or Story it's an add-on.</p>
+          <h3 style="margin:0 0 10px;font-family:var(--font-body);font-weight:400;font-size:clamp(19px,2vw,22px);line-height:1.4;color:var(--text);">Is the ceremony film in Legacy the same film?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. Legacy already includes the full ceremony film, so there's nothing to add. On Essentials or Story it's an add-on.</p>
         </div>
       </div>
-      <p data-reveal style="margin:26px 0 0;font-size:14px;color:var(--muted);font-weight:300;">Before you book anyone, read my answers to <a href="wedding-videographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">questions to ask a wedding videographer</a>.</p>
+      <p data-reveal style="margin:26px 0 0;font-size:16px;color:var(--muted);font-weight:400;">Before you book anyone, read my answers to <a href="wedding-videographer-questions.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">questions to ask a wedding videographer</a>.</p>
     </div>
   </section>
 
-  <section style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);overflow:hidden;text-align:center;">
-    <div style="position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 100%,var(--glow) 0%,transparent 60%);opacity:.35;"></div>
+  <section style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg2);overflow:hidden;text-align:center;">
+    
     <div style="position:relative;max-width:760px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);">Is your ceremony date open?</h2>
-      <p data-reveal data-delay="120" style="margin:0 auto 28px;max-width:52ch;overflow-wrap:anywhere;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Tell me your date and the name of your church or venue. I serve Oxford and Madison, and I usually reply within a day.</p>
-      <a data-reveal data-delay="200" href="contact.html?type=weddings&amp;from=wedding-ceremony-film" style="display:inline-block;text-decoration:none;color:#fff;background:var(--accent);padding:15px 30px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 26px var(--glow);">Check your date</a>
+      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);">Is your ceremony date open?</h2>
+      <p data-reveal data-delay="120" style="margin:0 auto 28px;max-width:52ch;overflow-wrap:anywhere;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Tell me your date and the name of your church or venue. I serve Oxford and Madison, and I usually reply within a day.</p>
+      <a class="btn solid" data-reveal data-delay="200" href="contact.html?type=weddings&amp;from=wedding-ceremony-film">Check your date</a>
     </div>
   </section>
   </main>
 
   <!-- FOOTER -->
-  <footer style="background:var(--bg);padding:clamp(48px,8vh,80px) clamp(20px,5vw,64px) 40px;border-top:1px solid var(--line);">
-    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end;">
-      <a href="/" style="text-decoration:none;display:flex;align-items:center;">
-        <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:76px;width:auto;display:block;">
-      </a>
-      <div style="display:flex;flex-wrap:wrap;gap:22px;">
-        <a href="pricing.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Pricing</a>
-        <a href="blog.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Blog</a>
-        <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Instagram</a>
-        <a href="https://www.youtube.com/@Samuellongproductions" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">YouTube</a>
-        <a href="https://www.linkedin.com/in/samuellong22/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">LinkedIn</a>
-        <a href="privacy.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Privacy</a>
-        <a href="terms.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Terms</a>
-      </div>
-    </div>
-    <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
-      <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
-      <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
-      <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
-    </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
-    <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
-    <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</span>
-    </div>
-  </footer>
+  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Event photography by <a href="https://slpmedia.pro/?src=slp-footer">SLP Media</a>, a brand of Samuel Long Productions LLC.</p><p>Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
 
 </div>
 

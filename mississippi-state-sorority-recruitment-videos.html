@@ -253,8 +253,8 @@
 <script defer src="site.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="uploads/video/ddd-philanthropy-poster.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/paper.css">
 <style>
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -263,18 +263,14 @@
     nav a{font-size:11px !important;letter-spacing:.12em !important;}
     nav img{height:40px !important;}
   }
-  :root{
-    --bg:#08080a;--bg2:#101013;--panel:#15151a;--text:#f5f3ef;--muted:#9c9aa0;
-    --line:rgba(255,255,255,.1);--accent:#d0021b;--glow:rgba(208,2,27,.5);
-    --font-display:'Bebas Neue',sans-serif;--font-body:'Sora',sans-serif;
-  }
+  
   section[id]{scroll-margin-top:100px;}
   @keyframes slpKenP{0%{transform:scale(1.02);}100%{transform:scale(1.14);}}
   @media (prefers-reduced-motion:reduce){ .ken{animation:none !important;} }
-  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:8px;background:#fff;color:#08080a;font-family:var(--font-body);font-size:14px;font-weight:600;text-decoration:none;}
+  .skip{position:absolute;left:12px;top:-200px;z-index:10001;padding:12px 18px;border-radius:2px;background:var(--paper-hi);color:var(--paper);font-family:var(--font-body);font-size:16px;font-weight:400;text-decoration:none;}
   .skip:focus{top:12px;outline:2px solid var(--accent);outline-offset:2px;}
   #main{scroll-margin-top:100px;}
-  a:focus-visible,button:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto !important;}
     *,*::before,*::after{animation:none !important;transition:none !important;}
@@ -283,211 +279,167 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div style="background:var(--bg);color:var(--text);font-family:var(--font-body);min-height:100vh;overflow-x:hidden;position:relative;">
+<div class="paper">
 
-  <div style="position:fixed;inset:0;z-index:9000;pointer-events:none;mix-blend-mode:overlay;opacity:.06;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;);"></div>
-
-  <div id="progress" style="position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;z-index:10000;box-shadow:0 0 14px var(--glow);"></div>
-
-  <nav style="position:fixed;top:0;left:0;right:0;z-index:8000;display:flex;flex-direction:column;align-items:center;gap:9px;padding:14px clamp(20px,5vw,64px);border-bottom:1px solid var(--line);background:var(--bg);color:#fff;">
-    <a href="/" style="text-decoration:none;color:inherit;display:flex;align-items:center;">
-      <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:46px;width:auto;display:block;">
-    </a>
-    <div style="display:flex;align-items:center;gap:clamp(12px,3vw,34px);justify-content:center;flex-wrap:wrap;">
-      <a href="about.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">About</a>
-      <a href="portfolio.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Portfolio</a>
-      <a href="pricing.html" style="text-decoration:none;color:inherit;font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;">Pricing</a>
-      <a href="contact.html" style="text-decoration:none;color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--accent);padding:7px 15px;border-radius:999px;">Book</a>
-    </div>
-  </nav>
+  <header class="site-top"><nav class="nav" aria-label="Main"><div class="side"><a href="/about.html">About</a><a href="/portfolio.html">Portfolio</a><a href="/pricing.html">Pricing</a></div><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="136" height="76"></a><div class="side end"><a href="/contact.html">Book a date</a></div></nav></header>
 
   <main id="main">
-  <header style="position:relative;padding:clamp(128px,17vh,168px) clamp(20px,5vw,64px) clamp(44px,7vh,72px);overflow:hidden;">
-    <div style="position:absolute;inset:0;z-index:0;background:radial-gradient(90% 70% at 85% 100%,var(--glow) 0%,transparent 60%);opacity:.3;"></div>
-    <div style="position:relative;z-index:1;max-width:1200px;margin:0 auto;">
-      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.9;color:#fff;font-size:clamp(44px,9vw,120px);max-width:20ch;">Mississippi State sorority recruitment videos</h1>
+  <header class="phero"><div class="phero-in"><div class="phero-copy">
+    
+    <div style="position:relative;max-width:1200px;margin:0 auto;">
+      <h1 data-reveal style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(37.8px,5.9vw,79.2px);max-width:20ch;">Mississippi State sorority recruitment videos</h1>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(16px,3vh,32px);">
         <div>
-          <p data-reveal data-delay="120" style="margin:0;max-width:46ch;font-size:clamp(15px,1.7vw,19px);line-height:1.7;color:#e7e4df;font-weight:300;">I make recruitment films for Panhellenic chapters at Mississippi State in Starkville. Your chapter needs one film, and it plays during PNM Orientation, when potential new members watch a video from every chapter before they ever walk into your house. The films on this page are my Ole Miss work for Tri Delta and Chi Omega, and I bring the same process to Starkville.</p>
+          <p data-reveal data-delay="120" style="margin:0;max-width:46ch;font-size:clamp(17px,1.8vw,21px);line-height:1.7;color:var(--muted);font-weight:400;">I make recruitment films for Panhellenic chapters at Mississippi State in Starkville. Your chapter needs one film, and it plays during PNM Orientation, when potential new members watch a video from every chapter before they ever walk into your house. The films on this page are my Ole Miss work for Tri Delta and Chi Omega, and I bring the same process to Starkville.</p>
           <div data-reveal data-delay="200" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;">
-            <a href="contact.html?type=greek&amp;from=recruitment-msu" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 16px;border-radius:999px;font-size:12px;letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Book a free planning meeting</a>
+            <a class="btn solid" href="contact.html?type=greek&amp;from=recruitment-msu">Book a free planning meeting</a>
           </div>
         </div>
         <div style="width:100%;">
-          <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;box-shadow:0 24px 70px rgba(0,0,0,.5);">
+          <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;;">
             <video controls preload="none" playsinline aria-label="Tri Delta Philanthropy film, Ole Miss" poster="uploads/video/ddd-philanthropy-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
               <source src="uploads/video/ddd-philanthropy.mp4" type="video/mp4">
               <track kind="captions" src="uploads/video/ddd-philanthropy.vtt" srclang="en" label="English">
             </video>
           </div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Tri Delta Philanthropy, Ole Miss Sorority Film</p>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Tri Delta Philanthropy, Ole Miss Sorority Film</p>
         </div>
       </div>
     </div>
-  </header>
+  </div></div></header>
 
-  <section id="rounds" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="rounds" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:18ch;">How recruitment runs at Mississippi State</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">In 2026, Mississippi State's nine Panhellenic chapters held primary recruitment from August 12 to 18 and <a href="https://www.msstate.edu/state-spotlight/2026/08/running-home" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">welcomed 910 new members</a> on Bid Day. Round one is PNM Orientation, followed by Philanthropy, Sisterhood and Preference, according to the <a href="https://www.greeks.msstate.edu/prospective-members/PHC/information-faqs" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Mississippi State Panhellenic FAQ</a>. Your film plays at orientation, so it's where most potential new members first see your chapter.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:18ch;">How recruitment runs at Mississippi State</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">In 2026, Mississippi State's nine Panhellenic chapters held primary recruitment from August 12 to 18 and <a href="https://www.msstate.edu/state-spotlight/2026/08/running-home" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">welcomed 910 new members</a> on Bid Day. Round one is PNM Orientation, followed by Philanthropy, Sisterhood and Preference, according to the <a href="https://www.greeks.msstate.edu/prospective-members/PHC/information-faqs" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Mississippi State Panhellenic FAQ</a>. Your film plays at orientation, so it's where most potential new members first see your chapter.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Aug 12, 2026</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">PNM Orientation</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Run by Panhellenic, before chapter rounds start. Potential new members watch a video from every chapter with their Gamma Chi groups. This is where your film plays.</p>
+        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Aug 12, 2026</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">PNM Orientation</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Run by Panhellenic, before chapter rounds start. Potential new members watch a video from every chapter with their Gamma Chi groups. This is where your film plays.</p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Aug 13 to 14</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Philanthropy</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Your first round in person with potential new members, built around the cause your chapter gives to.</p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Aug 13 to 14</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Philanthropy</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Your first round in person with potential new members, built around the cause your chapter gives to.</p>
         </article>
-        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Aug 15 to 16</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Sisterhood</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">A live round about the friendships in your chapter, run by your members.</p>
+        <article data-fade data-delay="160" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Aug 15 to 16</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Sisterhood</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">A live round about the friendships in your chapter, run by your members.</p>
         </article>
-        <article data-fade data-delay="240" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Aug 18</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Bid Day</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Photos or a short recap reel of your new members running home are booked separately.</p>
+        <article data-fade data-delay="240" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Aug 18</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Bid Day</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Photos or a short recap reel of your new members running home are booked separately.</p>
         </article>
       </div>
-      <p data-reveal style="margin:28px 0 0;max-width:62ch;font-size:14px;line-height:1.7;color:var(--muted);font-weight:300;">Your film is made for orientation, and it keeps working after recruitment on your Instagram and website. Panhellenic sets new dates every year, so we check the 2027 schedule together at the planning meeting.</p>
+      <p data-reveal style="margin:28px 0 0;max-width:62ch;font-size:16px;line-height:1.7;color:var(--muted);font-weight:400;">Your film is made for orientation, and it keeps working after recruitment on your Instagram and website. Panhellenic sets new dates every year, so we check the 2027 schedule together at the planning meeting.</p>
     </div>
   </section>
 
-  <section id="starkville" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="starkville" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:18ch;">Filming in Starkville</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 16px;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">I drive to Starkville for your shoot days. The content meeting and the editing meeting can happen on a call, so the trips are only the days with a camera.</p>
-      <p data-reveal data-delay="160" style="margin:0 0 16px;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">B-roll goes wherever your chapter feels most like itself: your house, the Drill Field, the Chapel of Memories, the Cotton District or Davis Wade Stadium. If a spot needs permission to film, we sort that out before the shoot day.</p>
-      <p data-reveal data-delay="200" style="margin:0 0 16px;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Pricing is the same as at Ole Miss. Travel is added to your quote as its own line, so your treasurer and adviser can see exactly what it covers.</p>
-      <p data-reveal data-delay="240" style="margin:0 0 16px;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Your film has to be shot in the spring to be ready for August, so the planning happens this fall, before budgets are set. I'm booking spring 2027 dates now.</p>
-      <p data-reveal data-delay="280" style="margin:0 0 0;max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">I've been filming since 2019, and I also work in live broadcasting for the SEC Network as a technical director and replay operator.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:18ch;">Filming in Starkville</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 16px;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">I drive to Starkville for your shoot days. The content meeting and the editing meeting can happen on a call, so the trips are only the days with a camera.</p>
+      <p data-reveal data-delay="160" style="margin:0 0 16px;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">B-roll goes wherever your chapter feels most like itself: your house, the Drill Field, the Chapel of Memories, the Cotton District or Davis Wade Stadium. If a spot needs permission to film, we sort that out before the shoot day.</p>
+      <p data-reveal data-delay="200" style="margin:0 0 16px;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Pricing is the same as at Ole Miss. Travel is added to your quote as its own line, so your treasurer and adviser can see exactly what it covers.</p>
+      <p data-reveal data-delay="240" style="margin:0 0 16px;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Your film has to be shot in the spring to be ready for August, so the planning happens this fall, before budgets are set. I'm booking spring 2027 dates now.</p>
+      <p data-reveal data-delay="280" style="margin:0 0 0;max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">I've been filming since 2019, and I also work in live broadcasting for the SEC Network as a technical director and replay operator.</p>
     </div>
   </section>
 
-  <section id="films" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="films" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:18ch;">Recent recruitment films</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Both films were made at Ole Miss. More Greek life work is in my <a href="portfolio-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">portfolio</a>, and the full set is on my <a href="sorority-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss recruitment video</a> page.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:18ch;">Recent recruitment films</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Both films were made at Ole Miss. More Greek life work is in my <a href="portfolio-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">portfolio</a>, and the full set is on my <a href="sorority-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss recruitment video</a> page.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:clamp(24px,3vw,36px);">
         <div data-fade style="width:100%;">
-          <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;">
+          <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;">
             <video controls preload="none" playsinline aria-label="Chi Omega Sisterhood recruitment film, Ole Miss" poster="uploads/video/chi-o-sisterhood-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
               <source src="uploads/video/chi-o-sisterhood.mp4" type="video/mp4">
               <track kind="captions" src="uploads/video/chi-o-sisterhood.vtt" srclang="en" label="English">
             </video>
           </div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Sisterhood, Ole Miss Recruitment Film</p>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Chi Omega Sisterhood, Ole Miss Recruitment Film</p>
         </div>
         <div data-fade data-delay="80" style="width:100%;">
-          <div style="border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;">
+          <div class="mat" style="border-radius:2px;overflow:hidden;border:1px solid var(--line);background:#000;">
             <video controls preload="none" playsinline aria-label="Chi Omega Greek Day recruitment film, Ole Miss" poster="uploads/video/chi-o-greek-day-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000;">
               <source src="uploads/video/chi-o-greek-day.mp4" type="video/mp4">
               <track kind="captions" src="uploads/video/chi-o-greek-day.vtt" srclang="en" label="English">
             </video>
           </div>
-          <p style="margin:14px 0 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Chi Omega Greek Day, Ole Miss Recruitment Film</p>
+          <p style="margin:14px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Chi Omega Greek Day, Ole Miss Recruitment Film</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="packages" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);">
+  <section id="packages" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:16ch;">Recruitment video packages</h2>
-      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Mississippi State chapters need one film, so the Single Full Production is the usual fit, or a talking-head shoot if you'd rather cut it yourselves. Every price is on my <a href="pricing-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">sorority recruitment video pricing</a> page, with travel to Starkville added to your quote.</p>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:16ch;">Recruitment video packages</h2>
+      <p data-reveal data-delay="120" style="margin:0 0 clamp(28px,4vh,44px);max-width:62ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Mississippi State chapters need one film, so the Single Full Production is the usual fit, or a talking-head shoot if you'd rather cut it yourselves. Every price is on my <a href="pricing-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">sorority recruitment video pricing</a> page, with travel to Starkville added to your quote.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;">
-        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">1 video</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Single Full Production</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">Your one recruitment film for PNM Orientation. At Ole Miss it's a two-hour talking-head day plus an hour of b-roll at one location. If your chapter wants a high-energy film with very little talking, we keep it to a short intro from your president or recruitment chair and move those hours to your locations. A content meeting, an editing meeting and five revisions are included.</p>
+        <article data-fade style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">1 video</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Single Full Production</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">Your one recruitment film for PNM Orientation. At Ole Miss it's a two-hour talking-head day plus an hour of b-roll at one location. If your chapter wants a high-energy film with very little talking, we keep it to a short intro from your president or recruitment chair and move those hours to your locations. A content meeting, an editing meeting and five revisions are included.</p>
         </article>
-        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:10px;background:var(--panel);">
-          <span style="font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);">Shoot day</span>
-          <h3 style="margin:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.03em;line-height:1;font-size:clamp(22px,2.4vw,30px);">Talking Head Only</h3>
-          <p style="margin:0;font-size:14px;line-height:1.65;color:var(--muted);font-weight:300;">One camera and one two-hour shoot day. You get the color-graded clips from that day. B-roll isn't part of this one, so it fits chapters that edit their own film.</p>
+        <article data-fade data-delay="80" style="display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.6vw,30px);border:1px solid var(--line);border-radius:2px;background:var(--panel);">
+          <span style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);">Shoot day</span>
+          <h3 style="margin:0;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;font-size:clamp(20.9px,2vw,28.5px);">Talking Head Only</h3>
+          <p style="margin:0;font-size:16px;line-height:1.65;color:var(--muted);font-weight:400;">One camera and one two-hour shoot day. You get the color-graded clips from that day. B-roll isn't part of this one, so it fits chapters that edit their own film.</p>
         </article>
       </div>
       <div data-reveal style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
-        <a href="pricing-video.html#greek" style="text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,.35);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;">Recruitment film pricing</a>
-        <a href="contact.html?type=greek&amp;from=recruitment-msu-quote" style="text-decoration:none;color:#fff;background:var(--accent);padding:13px 24px;border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 22px var(--glow);">Get a quote</a>
+        <a class="btn line" href="pricing-video.html#greek">Recruitment film pricing</a>
+        <a class="btn solid" href="contact.html?type=greek&amp;from=recruitment-msu-quote">Get a quote</a>
       </div>
     </div>
   </section>
 
-  <section id="faq" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);border-top:1px solid var(--line);">
+  <section id="faq" style="padding:clamp(64px,11vh,120px) clamp(20px,5vw,64px);background:var(--bg2);">
     <div style="max-width:1200px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);max-width:18ch;">Questions from chapters</h2>
+      <h2 data-reveal style="margin:0 0 18px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);max-width:18ch;">Questions from chapters</h2>
       <div style="margin-top:clamp(20px,3vh,32px);">
         <div data-fade style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-size:clamp(16px,1.8vw,19px);font-weight:500;line-height:1.4;color:var(--text);">Do you film sorority recruitment videos at Mississippi State?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. I film recruitment videos for Panhellenic chapters at Mississippi State in Starkville. I drive over for the shoot days, and the planning and editing meetings can happen on a call.</p>
+          <h3 style="margin:0 0 10px;font-size:clamp(18px,1.9vw,21px);font-weight:400;line-height:1.4;color:var(--text);">Do you film sorority recruitment videos at Mississippi State?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. I film recruitment videos for Panhellenic chapters at Mississippi State in Starkville. I drive over for the shoot days, and the planning and editing meetings can happen on a call.</p>
         </div>
         <div data-fade style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-size:clamp(16px,1.8vw,19px);font-weight:500;line-height:1.4;color:var(--text);">How much does a recruitment video cost at Mississippi State?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">The packages and prices are the same as at Ole Miss, and every price is on my <a href="pricing-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">video pricing page</a>. Travel to Starkville is added to your quote as its own line, so your treasurer can see what it covers.</p>
+          <h3 style="margin:0 0 10px;font-size:clamp(18px,1.9vw,21px);font-weight:400;line-height:1.4;color:var(--text);">How much does a recruitment video cost at Mississippi State?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">The packages and prices are the same as at Ole Miss, and every price is on my <a href="pricing-video.html#greek" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">video pricing page</a>. Travel to Starkville is added to your quote as its own line, so your treasurer can see what it covers.</p>
         </div>
         <div data-fade style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-size:clamp(16px,1.8vw,19px);font-weight:500;line-height:1.4;color:var(--text);">How many recruitment videos does a Mississippi State chapter need?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">One. Your film plays during PNM Orientation, when potential new members watch a video from every chapter with their Gamma Chi groups. After that, your members take over in person for Philanthropy, Sisterhood and Preference, and the film keeps working on your Instagram and website.</p>
+          <h3 style="margin:0 0 10px;font-size:clamp(18px,1.9vw,21px);font-weight:400;line-height:1.4;color:var(--text);">How many recruitment videos does a Mississippi State chapter need?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">One. Your film plays during PNM Orientation, when potential new members watch a video from every chapter with their Gamma Chi groups. After that, your members take over in person for Philanthropy, Sisterhood and Preference, and the film keeps working on your Instagram and website.</p>
         </div>
         <div data-fade style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-size:clamp(16px,1.8vw,19px);font-weight:500;line-height:1.4;color:var(--text);">When should our chapter book?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">In the fall. Filming happens in the spring so your film is done before recruitment starts in August. I'm booking spring 2027 dates now.</p>
+          <h3 style="margin:0 0 10px;font-size:clamp(18px,1.9vw,21px);font-weight:400;line-height:1.4;color:var(--text);">When should our chapter book?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">In the fall. Filming happens in the spring so your film is done before recruitment starts in August. I'm booking spring 2027 dates now.</p>
         </div>
         <div data-fade style="padding:22px 0;border-top:1px solid var(--line);">
-          <h3 style="margin:0 0 10px;font-size:clamp(16px,1.8vw,19px);font-weight:500;line-height:1.4;color:var(--text);">Do you film fraternity rush videos at Mississippi State?</h3>
-          <p style="margin:0;max-width:70ch;font-size:clamp(15px,1.6vw,16px);line-height:1.7;color:var(--muted);font-weight:300;">Yes. Most fraternity rush videos are a single film, so the Single Full Production or a Talking Head Only shoot usually fits. Send me what you have in mind and I'll quote it. You can watch the rush video I made for Delta Psi at Ole Miss on my <a href="ole-miss-fraternity-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss fraternity rush videos</a> page.</p>
+          <h3 style="margin:0 0 10px;font-size:clamp(18px,1.9vw,21px);font-weight:400;line-height:1.4;color:var(--text);">Do you film fraternity rush videos at Mississippi State?</h3>
+          <p style="margin:0;max-width:70ch;font-size:clamp(17px,1.7vw,18px);line-height:1.7;color:var(--muted);font-weight:400;">Yes. Most fraternity rush videos are a single film, so the Single Full Production or a Talking Head Only shoot usually fits. Send me what you have in mind and I'll quote it. You can watch the rush video I made for Delta Psi at Ole Miss on my <a href="ole-miss-fraternity-recruitment-videos.html" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">Ole Miss fraternity rush videos</a> page.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="planning-meeting" style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg);border-top:1px solid var(--line);overflow:hidden;text-align:center;">
-    <div style="position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 100%,var(--glow) 0%,transparent 60%);opacity:.35;"></div>
+  <section id="planning-meeting" style="position:relative;padding:clamp(72px,12vh,130px) clamp(20px,5vw,64px);background:var(--bg);overflow:hidden;text-align:center;">
+    
     <div style="position:relative;max-width:760px;margin:0 auto;">
-      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.02em;line-height:.95;color:#fff;font-size:clamp(36px,6vw,72px);">Free planning meeting</h2>
-      <p data-reveal data-delay="120" style="margin:0 auto 16px;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">I meet with your chapter, in person in Starkville or on a call, show you how my process works, and leave you with a rough plan and a full cost estimate, travel included. No surprises, no commitment pressure.</p>
-      <p data-reveal data-delay="160" style="margin:0 auto 28px;max-width:52ch;font-size:clamp(15px,1.6vw,17px);line-height:1.7;color:var(--muted);font-weight:300;">Send me a note and I'll reply personally, usually within a day. You can also email <a href="mailto:samuel@samuellongproductions.com" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">samuel@samuellongproductions.com</a>.</p>
-      <a data-reveal data-delay="200" href="contact.html?type=greek&amp;from=recruitment-msu" style="display:inline-block;text-decoration:none;color:#fff;background:var(--accent);padding:15px 16px;border-radius:999px;font-size:12px;letter-spacing:.1em;white-space:nowrap;text-transform:uppercase;box-shadow:0 0 26px var(--glow);">Book a free planning meeting</a>
+      <h2 data-reveal style="margin:0 0 16px;font-family:var(--font-display);text-transform:none;letter-spacing:-0.012em;line-height:1.08;color:var(--text);font-size:clamp(31px,4.8vw,57.6px);">Free planning meeting</h2>
+      <p data-reveal data-delay="120" style="margin:0 auto 16px;max-width:52ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">I meet with your chapter, in person in Starkville or on a call, show you how my process works, and leave you with a rough plan and a full cost estimate, travel included. No surprises, no commitment pressure.</p>
+      <p data-reveal data-delay="160" style="margin:0 auto 28px;max-width:52ch;font-size:clamp(17px,1.7vw,19px);line-height:1.7;color:var(--muted);font-weight:400;">Send me a note and I'll reply personally, usually within a day. You can also email <a href="mailto:samuel@samuellongproductions.com" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">samuel@samuellongproductions.com</a>.</p>
+      <a class="btn solid" data-reveal data-delay="200" href="contact.html?type=greek&amp;from=recruitment-msu">Book a free planning meeting</a>
     </div>
   </section>
   </main>
 
   <!-- FOOTER -->
-  <footer style="background:var(--bg);padding:clamp(48px,8vh,80px) clamp(20px,5vw,64px) 40px;border-top:1px solid var(--line);">
-    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:flex-end;">
-      <a href="/" style="text-decoration:none;display:flex;align-items:center;">
-        <img src="uploads/logo.png" alt="Samuel Long Productions" style="height:76px;width:auto;display:block;">
-      </a>
-      <div style="display:flex;flex-wrap:wrap;gap:22px;">
-        <a href="pricing.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Pricing</a>
-        <a href="blog.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Blog</a>
-        <a href="https://www.instagram.com/samuellongproductions/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Instagram</a>
-        <a href="https://www.youtube.com/@Samuellongproductions" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">YouTube</a>
-        <a href="https://www.linkedin.com/in/samuellong22/" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">LinkedIn</a>
-        <a href="privacy.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Privacy</a>
-        <a href="terms.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Terms</a>
-      </div>
-    </div>
-    <nav aria-label="Services" data-services style="max-width:1200px;margin:30px auto 0;display:flex;flex-wrap:wrap;gap:14px 22px;">
-      <a href="greek-life.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Greek Life</a>
-      <a href="sorority-recruitment-videos.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Recruitment Films</a>
-      <a href="weddings.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Weddings</a>
-      <a href="commercial.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Commercial</a>
-      <a href="seniors.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Seniors</a>
-      <a href="event-photography.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Events</a>
-      <a href="website-design-mississippi.html" style="text-decoration:none;color:var(--muted);font-size:12px;letter-spacing:.18em;text-transform:uppercase;">Websites</a>
-    </nav>
-    <address data-nap style="max-width:1200px;margin:30px auto 0;font-style:normal;font-size:14px;line-height:1.7;color:var(--muted);"><strong style="color:var(--text);font-weight:500;">Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">(769) 231-7878</a>.</address>
-    <p data-slp-media style="max-width:1200px;margin:22px auto 0;font-size:12px;line-height:1.6;color:var(--muted);">Event photography by <a href="https://slpmedia.pro/?src=slp-footer" style="color:var(--text);text-decoration:underline;text-underline-offset:3px;">SLP Media</a>, a brand of Samuel Long Productions LLC.</p>
-    <div style="max-width:1200px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">© 2026 Samuel Long Productions</span>
-      <span style="font-size:11px;color:var(--muted);letter-spacing:.1em;">Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</span>
-    </div>
-  </footer>
+  <footer class="foot"><div class="foot-in"><div class="foot-about"><a class="mark" href="/"><img src="/uploads/paper/logo-ink.png" alt="Samuel Long Productions" width="118" height="66" loading="lazy"></a><address data-nap><strong>Samuel Long Productions</strong> is a photography and videography service in Oxford, Mississippi, covering Ole Miss Greek life, wedding films, commercial work, senior portraits and events. Call or text <a href="tel:+17692317878">(769) 231-7878</a>.</address><p>Event photography by <a href="https://slpmedia.pro/?src=slp-footer">SLP Media</a>, a brand of Samuel Long Productions LLC.</p><p>Oxford &amp; Madison, MS, serving the Jackson metro &amp; North Mississippi</p></div><nav aria-label="Services" data-services><a href="/greek-life.html">Greek Life</a><a href="/sorority-recruitment-videos.html">Recruitment films</a><a href="/weddings.html">Weddings</a><a href="/commercial.html">Commercial</a><a href="/seniors.html">Seniors</a><a href="/event-photography.html">Events</a><a href="/website-design-mississippi.html">Websites</a></nav><nav aria-label="More"><a href="/pricing.html">Pricing</a><a href="/blog.html">Blog</a><a href="https://www.instagram.com/samuellongproductions/">Instagram</a><a href="https://www.youtube.com/@Samuellongproductions">YouTube</a><a href="https://www.linkedin.com/in/samuellong22/">LinkedIn</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div><p class="copy">© 2026 Samuel Long Productions</p></footer>
 
 </div>
 
