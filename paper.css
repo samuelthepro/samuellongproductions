@@ -112,3 +112,39 @@ button.btn{font:inherit;cursor:pointer}
 .foot p a{display:inline;min-height:0}
 @media (max-width:760px){.foot-about{gap:14px}.foot p{margin:0}}
 @media (max-width:359px){.nav,.nav .side{gap:4px 14px!important}.nav{font-size:1.0625rem}}
+
+/* ---------- centred headings and intros on every page ---------- */
+.phero-copy,.hero-copy{text-align:center}
+.hero-copy{padding-right:0!important;margin-left:auto!important;margin-right:auto!important}
+.phero-copy h1,.phero-copy p{margin-left:auto!important;margin-right:auto!important}
+.phero-copy div[style*="flex-wrap"],.hero-choice,.sec-cta{justify-content:center}
+.choice{text-align:center!important}
+.sec-head{margin-left:auto!important;margin-right:auto!important;text-align:center}
+.paper section h2{margin-left:auto!important;margin-right:auto!important;text-align:center}
+.paper section h2~p{margin-left:auto!important;margin-right:auto!important}
+.paper section h2+p:not(:has(+p)):not(:has(+ul)){text-align:center}
+.paper section h2~div[style*="flex-wrap"]{justify-content:center}
+.cred-grid{text-align:center}
+@media (max-width:760px){.wow{aspect-ratio:4/5}.wow img{object-position:44% 50%}}
+
+/* ---------- centred footer ---------- */
+.foot{text-align:center}
+.foot-in{flex-direction:column;align-items:center;gap:28px}
+.foot-about{flex:0 1 auto;max-width:36em;align-items:center}
+.foot nav{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:0 26px}
+.foot nav+nav{margin-top:-20px}
+.foot .copy{margin-top:28px}
+.mat+p,.f-cap{text-align:center}
+.paper [style*="text-align:center"] span,.hero-sub,.phero-copy p,.foot p,.foot address{text-wrap:balance}
+@media (max-width:560px){.clients{grid-template-columns:1fr 1fr!important;gap:10px!important}.clients>div{padding:16px 10px!important;min-height:92px!important}}
+.clist>div{display:flex;align-items:center;justify-content:center;text-align:center}
+@media (max-width:560px){.clist{grid-template-columns:1fr 1fr!important}.clients>div:last-child:nth-child(odd),.clist>div:last-child:nth-child(odd){grid-column:1/-1}}
+.nb{display:inline-block}
+.paper section h2~div[style*="max-width"]{margin-left:auto!important;margin-right:auto!important}
+.paper section h2~a.btn{display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+.read section h2+p{text-align:left!important}
+.paper section h2~div[style="display:grid;gap:0;"]{max-width:880px;margin-left:auto;margin-right:auto}
+.paper section h2~ul{width:fit-content;margin-left:auto!important;margin-right:auto!important}
+#book-cta>div{margin:0 auto;text-align:center}
+#book-cta div[style*="flex-wrap"]{justify-content:center}
+.paper section h2~div[style="margin-top:clamp(20px,3vh,32px);"]{max-width:880px;margin-left:auto;margin-right:auto}
