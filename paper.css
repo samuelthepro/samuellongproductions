@@ -125,7 +125,6 @@ button.btn{font:inherit;cursor:pointer}
 .paper section h2+p:not(:has(+p)):not(:has(+ul)){text-align:center}
 .paper section h2~div[style*="flex-wrap"]{justify-content:center}
 .cred-grid{text-align:center}
-@media (max-width:760px){.wow{aspect-ratio:4/5}.wow img{object-position:44% 50%}}
 
 /* ---------- centred footer ---------- */
 .foot{text-align:center}
