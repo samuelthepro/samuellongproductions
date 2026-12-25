@@ -22,8 +22,6 @@
     { "source": "/real-estate-pricing/", "destination": "/commercial.html", "permanent": true },
     { "source": "/familyprices", "destination": "/pricing.html", "permanent": true },
     { "source": "/familyprices/", "destination": "/pricing.html", "permanent": true },
-    { "source": "/sorority-recruitment-videos-mississippi-state-alabama.html", "destination": "/alabama-sorority-recruitment-videos.html", "permanent": true },
-    { "source": "/sorority-recruitment-videos-mississippi-state-alabama", "destination": "/alabama-sorority-recruitment-videos.html", "permanent": true },
     { "source": "/wedding-pricing{/}?", "destination": "/pricing-video.html#weddings", "permanent": false },
     { "source": "/engagement-pricing{/}?", "destination": "/pricing-photo.html#weddings", "permanent": false },
     { "source": "/greek-video-pricing{/}?", "destination": "/pricing-video.html#greek", "permanent": false },
