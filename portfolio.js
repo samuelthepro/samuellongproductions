@@ -8,7 +8,7 @@
   var html = document.documentElement;
   var MODE = html.getAttribute('data-mode') || 'choose';
   var PAGE = html.getAttribute('data-page') === 'pricing' ? 'pricing' : 'portfolio';
-  var CATS = ['greek', 'weddings', 'commercial', 'seniors']; // Samuel's priority order; the first one opens by default
+  var CATS = ['greek', 'weddings', 'seniors', 'commercial']; // Samuel's priority order; the first one opens by default
   var LABELS = { weddings: 'Weddings', seniors: 'Seniors', greek: 'Greek Life', commercial: 'Commercial' };
   if (MODE === 'photo') LABELS.weddings = PAGE === 'pricing' ? 'Engagement' : 'Wedding/Engagement'; // photo packages are engagement sessions; the photo portfolio's first category is wedding/engagement photos
   // What the Book buttons say after the word Book
