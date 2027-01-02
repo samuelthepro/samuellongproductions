@@ -256,7 +256,18 @@
     });
   }
 
+  // ---------- Footer year ----------
+  // Pages ship with the year typed in, so it reads right without JavaScript; this moves it
+  // forward each January and never back (a visitor's clock can be wrong).
+  function setupYear() {
+    var now = new Date().getFullYear();
+    Array.prototype.forEach.call(document.querySelectorAll('[data-year]'), function (el) {
+      if (now > +el.textContent) el.textContent = now;
+    });
+  }
+
   function init() {
+    setupYear();
     setupForm();
     setupVideos();
     if (document.documentElement.getAttribute('data-page') === '404') track('404', { path: location.pathname.slice(0, 200) });
